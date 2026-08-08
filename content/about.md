@@ -11,8 +11,10 @@ showHero: false
 ---
 ![](img/avatar.jpg)
 
-This site is built with [Hugo](https://gohugo.io/) and the
-[Blowfish](https://blowfish.page/) theme, and deployed to GitHub Pages.
+Welcome to my little corner of the Internet. My name is Neo, and this website is a personal space where I document what I'm learning and working through.
 
-Front matter on any page (like `showDate: false` above) overrides the
-site-wide defaults from `config/_default/params.toml` for that page only.
+By day, I work in IT, where I'm responsible for delivery quality across a dev team at a local company — making sure what we ship actually holds up. Outside of work, my energy goes into a handful of things I genuinely care about: staying physically capable through better Health habits, being deliberate about Investment and long-term financial thinking, sharpening Charisma and how I connect with people, building small Habits that compound, and paying attention to Style as a form of self-respect and expression.
+
+I write here mostly for myself — to think out loud, track what's working, and revisit ideas later with a clearer head. If any of it is useful or resonates with you, that's a welcome bonus.
+
+Feel free to look around.
