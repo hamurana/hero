@@ -1,7 +1,7 @@
 ---
 title: The Expensive Decisions Are the Ones You Never Made
 topic: Investment
-date: 2026-08-09
+date: 2026-06-23
 description: "The costliest financial mistakes in your twenties and thirties aren't purchases. They're defaults — the city you stayed in, the job you didn't leave, the cash you never invested. Nobody decided any of them, which is exactly why they cost so much."
 tags:
   - Geographic Arbitrage
@@ -9,7 +9,7 @@ tags:
   - Equity Compensation
   - Opportunity Cost
   - Negative Equity
-draft: true
+draft: false
 ---
 
 {{< lead >}}

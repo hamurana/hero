@@ -1,14 +1,14 @@
 ---
 title: Wealth Is a Ratio, Not a Number
 topic: Investment
-date: 2026-08-09
+date: 2026--05-05
 description: "Someone earning $80,000 and spending $50,000 is wealthier than someone earning $300,000 and spending $290,000. Not on the way to being wealthier — wealthier now. Once you accept that, most money advice reorganises itself into a sequence."
 tags:
   - Savings Ratio
   - Buyback Loop
   - Circle of Competence
   - Equity vs Time-Bound Income
-draft: true
+draft: false
 ---
 
 {{< lead >}}

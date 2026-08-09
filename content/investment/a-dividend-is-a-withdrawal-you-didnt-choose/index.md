@@ -1,7 +1,7 @@
 ---
 title: A Dividend Is a Withdrawal You Didn't Choose
 topic: Investment
-date: 2026-08-09
+date: 2026-06-09
 description: "Dividend investing isn't an income strategy. It's a withdrawal strategy where the company picks the timing, the amount, and the tax bill. That's worth paying for — but only if you know that's what you're buying."
 tags:
   - Dividend Irrelevance
@@ -9,7 +9,7 @@ tags:
   - Safe Withdrawal Rate
   - Sequence of Returns Risk
   - Tax Drag
-draft: true
+draft: false
 ---
 
 {{< lead >}}

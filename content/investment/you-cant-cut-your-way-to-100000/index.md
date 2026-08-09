@@ -1,14 +1,14 @@
 ---
 title: You Can't Cut Your Way to $100,000
 topic: Investment
-date: 2026-08-09
+date: 2026-05-06
 description: "Cancelling Netflix saves you $180 a year. A side project that clears $500 a month adds $6,000. Both are called \"getting serious about money,\" and only one of them meaningfully shortens the six and a half years it takes to reach your first $100,000."
 tags:
   - Income vs Frugality
   - Credit Card APR
   - Automation
   - Lifestyle Inflation
-draft: true
+draft: false
 ---
 
 {{< lead >}}

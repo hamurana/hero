@@ -1,14 +1,14 @@
 ---
 title: The Fund You Pick Is Really a Fee You Pick
 topic: Investment
-date: 2026-08-09
+date: 2026-06-26
 description: "Index fund, mutual fund, hedge fund, ETF. Four names, four sales pitches, one real difference: what they charge you. And the charge predicts your outcome better than the strategy ever does."
 tags:
   - Expense Ratio
   - Two and Twenty
   - SPIVA
   - Buffett Bet
-draft: true
+draft: false
 ---
 
 {{< lead >}}

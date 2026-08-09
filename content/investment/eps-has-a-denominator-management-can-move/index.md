@@ -1,14 +1,14 @@
 ---
 title: EPS Has a Denominator Management Can Move
 topic: Investment
-date: 2026-08-09
+date: 2026-06-06
 description: "Earnings per share looks like a fact about a business. It's a fraction, and companies have spent over a trillion dollars a year buying back shares — which raises EPS without earning an extra cent."
 tags:
   - Share Buybacks
   - Dilution
   - Earnings Per Share
   - Earnings Management
-draft: true
+draft: false
 ---
 
 {{< lead >}}

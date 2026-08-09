@@ -1,14 +1,14 @@
 ---
 title: The All-Time-High Data Is Right. It's Also All American.
 topic: Investment
-date: 2026-08-09
+date: 2026-06-21
 description: "Buying at record highs beats waiting for a dip. The research supports it, and it's worth acting on. It's also drawn entirely from one index of one country during that country's most dominant stretch — which changes what you should buy, not whether you should buy."
 tags:
   - Home Country Bias
   - Equal Weight Indexing
   - Index Concentration
   - MSCI ACWI
-draft: true
+draft: false
 ---
 
 {{< lead >}}

@@ -1,14 +1,14 @@
 ---
 title: Market Cap Is the Sticker Price, Not the Bill
 topic: Investment
-date: 2026-08-09
+date: 2026-06-11
 description: "Two companies both \"worth\" $500 million can cost wildly different amounts to buy. Market cap prices the equity. Enterprise value prices the business — and the gap between them is where the debt is hiding."
 tags:
   - Enterprise Value
   - EV/EBITDA
   - EV/Revenue
   - Net Debt
-draft: true
+draft: false
 ---
 
 {{< lead >}}

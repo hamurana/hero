@@ -1,14 +1,14 @@
 ---
 title: Run the Total-Cost Number and PCP Falls Apart
 topic: Investment
-date: 2026-08-09
+date: 2026-06-17
 description: "There's one calculation that ranks every way of getting a car: deposit, plus all payments, plus any balloon, minus what you sell it for. Run it on a £30,000 Audi and the most popular financing option in Britain lands dead last — twice."
 tags:
   - PCP Finance
   - Total Cost of Ownership
   - Depreciation Curve
   - Balloon Payment
-draft: true
+draft: false
 ---
 
 {{< lead >}}

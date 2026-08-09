@@ -1,14 +1,14 @@
 ---
 title: The Real Milestone Isn't $100k — It's the Crossover
 topic: Investment
-date: 2026-08-09
+date: 2026-06-30
 description: "$100,000 gets treated as a magic threshold. It isn't. It's just where, at $1,000 a month, your portfolio starts earning more than you contribute. That crossover is the actual milestone — and yours sits at a different number."
 tags:
   - Crossover Point
   - Compounding Flywheel
   - Lifestyle Inflation
   - Forced Selling
-draft: true
+draft: false
 ---
 
 {{< lead >}}

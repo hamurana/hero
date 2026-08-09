@@ -1,14 +1,14 @@
 ---
 title: Optionality Is the Asset That Compounds in Your Twenties
 topic: Investment
-date: 2026-08-09
+date: 2026-06-14
 description: "Most money advice for young people is about restriction — spend less, save more, wait. The advice that actually pays is about the opposite: buying the ability to change your mind later, and refusing anything that locks it."
 tags:
   - Sunk Cost Fallacy
   - Credit Utilisation
   - Optionality
   - Fast Lane Income
-draft: true
+draft: false
 ---
 
 {{< lead >}}

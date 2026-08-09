@@ -1,7 +1,7 @@
 ---
 title: Seven ETF Mistakes, One Root Cause
 topic: Investment
-date: 2026-08-09
+date: 2026-06-18
 description: "Every expensive ETF mistake is the same mistake wearing a different hat: you bought the name instead of the fact sheet. Seven versions of it, and each one has a document that would have told you."
 tags:
   - Tracking Error
@@ -9,7 +9,7 @@ tags:
   - Volatility Decay
   - Fund Fact Sheet
   - Best Days Clustering
-draft: true
+draft: false
 ---
 
 {{< lead >}}

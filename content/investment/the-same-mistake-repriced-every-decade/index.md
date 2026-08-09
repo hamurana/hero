@@ -1,7 +1,7 @@
 ---
 title: The Same Mistake, Repriced Every Decade
 topic: Investment
-date: 2026-08-09
+date: 2026-05-02
 description: "The money mistakes people make at 25, 45 and 65 look completely different and are the same mistake: money that should have been compounding wasn't. Only the price tag changes, and it goes up every decade."
 tags:
   - Cost of Ownership
@@ -9,7 +9,7 @@ tags:
   - Social Security Timing
   - Whole Life Insurance
   - Fee Drag
-draft: true
+draft: false
 ---
 
 {{< lead >}}

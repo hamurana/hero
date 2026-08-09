@@ -1,7 +1,7 @@
 ---
 title: Passive Income Is Just Labour You Front-Load
 topic: Investment
-date: 2026-08-09
+date: 2026-06-15
 description: "Nothing on any passive income list is passive on day one. You're buying an income-producing asset with work instead of money — and the only useful way to compare the options is by how long you pay before the payments stop."
 tags:
   - REITs
@@ -9,7 +9,7 @@ tags:
   - Affiliate Commissions
   - Print on Demand
   - Digital Products
-draft: true
+draft: false
 ---
 
 {{< lead >}}

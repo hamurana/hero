@@ -1,14 +1,14 @@
 ---
 title: An All-Time High Is Not a Warning Sign
 topic: Investment
-date: 2026-08-09
+date: 2026-06-04
 description: "Buying at a record high feels reckless. The data says it's slightly better than buying on a random day, and considerably better than waiting for the dip you're holding out for. The danger you're sensing is manufactured by your own wiring."
 tags:
   - Loss Aversion
   - Regret Aversion
   - Best Days Clustering
   - Dollar-Cost Averaging
-draft: true
+draft: false
 ---
 
 {{< lead >}}

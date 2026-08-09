@@ -1,14 +1,14 @@
 ---
 title: You're Not Behind — You're Using a Rigged Scorecard
 topic: Investment
-date: 2026-08-09
+date: 2026-05-10
 description: "The feeling of being financially behind is mostly manufactured. It comes from comparing your complete finances against other people's visible ones, on a scorecard that moves the moment you reach it."
 tags:
   - Upward Comparison
   - Hedonic Treadmill
   - Buy Now Pay Later
   - Status Symbols
-draft: true
+draft: false
 ---
 
 {{< lead >}}

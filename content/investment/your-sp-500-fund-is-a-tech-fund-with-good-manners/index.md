@@ -1,14 +1,14 @@
 ---
 title: Your S&P 500 Fund Is a Tech Fund With Good Manners
 topic: Investment
-date: 2026-08-09
+date: 2026-05-08
 description: "Five hundred and five companies sounds like diversification. Then you read the sector table, find nearly a third of your money in one industry, and realise the headline number was describing the packaging, not the contents."
 tags:
   - Sector Concentration
   - Market-Cap Weighting
   - Top-10 Concentration
   - Equal Weight Indexing
-draft: true
+draft: false
 ---
 
 {{< lead >}}

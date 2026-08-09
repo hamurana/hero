@@ -1,7 +1,7 @@
 ---
 title: Risk Isn't One Number — It's Four
 topic: Investment
-date: 2026-08-09
+date: 2026-06-20
 description: "Every asset gets ranked on one line, safest to riskiest. That line is a lie of compression. Risk has four separate dimensions, and the one that wrecks you is always the one you weren't measuring."
 tags:
   - Maximum Drawdown
@@ -9,7 +9,7 @@ tags:
   - Volatility Decay
   - Correlation
   - Time Horizon
-draft: true
+draft: false
 ---
 
 {{< lead >}}
