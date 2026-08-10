@@ -1,0 +1,5 @@
+{{/* Blowfish renders this partial at the foot of an article when
+     `showComments` is true (params.toml `[article]`, or per-post front
+     matter). Hugo's built-in Disqus template reads the shortname from
+     `[services.disqus]` in hugo.toml and renders nothing until it is set. */}}
+{{ template "_internal/disqus.html" . }}

@@ -23,6 +23,10 @@ enableEmoji = true
 [services.googleAnalytics]
   id = "G-MMKDCMH7TW"
 
+[services.disqus]
+  shortname = "ncw-1"
+
+
 [pagination]
   pagerSize = 12 # posts per page on list pages
 
