@@ -5,10 +5,9 @@ date: 2026-04-10
 draft: false
 description: "Nine summer rules, and they all come from the same place. Warmth plus informality makes people stop choosing and start defaulting — and every item below is what defaulting looks like."
 tags:
-  - Summer Defaults
-  - Shorts Inseam
-  - White Linen Maintenance
-  - Convenience Over Intention
+  - Colour & Fabric
+  - Dress Codes
+  - Fit & Tailoring
 ---
 
 # Heat Is Not an Excuse to Stop Deciding

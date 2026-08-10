@@ -4,11 +4,8 @@ topic: Health
 date: 2026-04-12
 description: "The most expensive supplement is the one solving a problem you don't have. Someone can eat well and train consistently for a decade and still show deficiencies on blood work — which is the entire argument for testing before buying, and against copying anyone else's stack."
 tags:
-  - Blood Work
-  - Glycine Dosing
-  - Psyllium
-  - Creatine
-  - Apolipoprotein B
+  - Biomarkers
+  - Nutrition
 draft: false
 ---
 

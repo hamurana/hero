@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-06-22
 description: "A fund's 16.25% compound annual return is a true number that describes an experience nobody had. The year-by-year column underneath it — +35.24%, +27.64%, −12.69% — is the one that decides whether you're still holding."
 tags:
-  - CAGR vs Annual Returns
-  - Return Dispersion
-  - Management Expense Ratio
-  - Worst Quarter
+  - Compounding
+  - Investment Risk
+  - Fees & Costs
 draft: false
 ---
 

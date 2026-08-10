@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-05-03
 description: "Living off dividends is one division problem: desired income ÷ yield = capital required. What nobody mentions is that the yield you plug in isn't a setting you choose. It's a description of the companies you'll be forced to own."
 tags:
-  - Dividend Yield Trap
-  - Dividend Aristocrats
-  - Total Return
-  - Qualified Dividends
+  - Dividends
+  - Retirement
+  - Investment Risk
 draft: false
 ---
 

@@ -4,11 +4,9 @@ topic: Investment
 date: 2026-05-02
 description: "The money mistakes people make at 25, 45 and 65 look completely different and are the same mistake: money that should have been compounding wasn't. Only the price tag changes, and it goes up every decade."
 tags:
-  - Cost of Ownership
-  - Retirement Underspending
-  - Social Security Timing
-  - Whole Life Insurance
-  - Fee Drag
+  - Retirement
+  - Fees & Costs
+  - Spending
 draft: false
 ---
 

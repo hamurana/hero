@@ -4,11 +4,9 @@ topic: Investment
 date: 2026-06-18
 description: "Every expensive ETF mistake is the same mistake wearing a different hat: you bought the name instead of the fact sheet. Seven versions of it, and each one has a document that would have told you."
 tags:
-  - Tracking Error
-  - Top-10 Concentration
-  - Volatility Decay
-  - Fund Fact Sheet
-  - Best Days Clustering
+  - ETFs & Funds
+  - Investment Risk
+  - Index Investing
 draft: false
 ---
 

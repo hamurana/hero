@@ -5,10 +5,9 @@ date: 2026-04-04
 draft: false
 description: "Three years between one everyday-carry video and the next, and the list got shorter rather than longer. That gap is the actual advice — skipping the yearly upgrade until you'd genuinely feel the difference when you finally switch."
 tags:
-  - Upgrade Cycles
-  - Longevity Over Novelty
-  - Sentimental Function
-  - Purpose-Built Bags
+  - Durability & Maintenance
+  - Spending
+  - Watches & Accessories
 ---
 
 # Keep It Long Enough to Notice

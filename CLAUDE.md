@@ -111,7 +111,70 @@ selectors.
   not read by any template. `categories: ["Health"]` is the actual Hugo
   taxonomy (`[taxonomies] category = "categories"` in `hugo.toml`) that
   `showTaxonomies = true` needs to render a badge on cards. Set `categories`
-  (not just `topic`) for a post's badge to actually show up.
+  (not just `topic`) for a post's badge to actually show up. **As of the tag
+  consolidation, every post sets `topic:` and no post sets `categories:`** —
+  so the card badge currently never renders anywhere on the site. Mapping
+  `topic` → `categories` would turn them all on at once; that's a deliberate
+  open decision, not an oversight to silently "fix".
+- Posts repeat their title as an `# H1` as the first line of the body. Blowfish
+  already renders the title from front matter, so this is a duplicate heading,
+  and it sits below `tableOfContents.startLevel = 2` — see the ToC section
+  above for why headings below `startLevel` break the ToC's indentation.
+
+## Tag taxonomy
+
+`tags` is a **controlled vocabulary of 42 terms**, fixed and closed. Do not
+invent a new tag for a new post — pick from this list. Adding a term is a
+deliberate taxonomy change, not a per-post decision.
+
+    Mind & Behaviour  Habits & Systems · Attention · Discipline ·
+                      Emotional Regulation · Confidence & Self-Concept ·
+                      Cognitive Bias · Simplicity · Durability & Maintenance
+    Social            Conversation · Presence · Relationships ·
+                      Status Signalling · Etiquette
+    Style             Fit & Tailoring · Wardrobe System · Colour & Fabric ·
+                      Footwear · Watches & Accessories · Grooming · Dress Codes
+    Health            Metabolic Health · Cardiovascular Health · Gut Health ·
+                      Nutrition · Meal Timing · Strength Training ·
+                      Cardio & Movement · Sleep · Longevity · Biomarkers
+    Money             Index Investing · ETFs & Funds · Fees & Costs ·
+                      Investment Risk · Valuation · Dividends · Compounding ·
+                      Retirement · Debt · Spending · Income & Career ·
+                      Market Cycles
+
+Rules that make the vocabulary work:
+
+- **2–4 tags per post**, typically 3. Current state: 128 posts, 354
+  assignments, ~2.8 per post.
+- **Tags are cross-cutting themes, never a restatement of the section.** A
+  post in `investment/` tagged only with money terms is fine, but the value
+  of the taxonomy is the crossings — `Status Signalling` spans charisma +
+  habit + investment, `Cognitive Bias` spans investment + habit + charisma,
+  `Spending` spans habit + investment, `Simplicity` spans habit + health +
+  style. Reach for a cross-section tag when one genuinely fits.
+- **Every tag must land on ≥2 posts.** `Dividends` (2) is the current floor
+  and the only term in single digits below 3; it's kept because it has no
+  honest parent term. A tag that would apply to exactly one post doesn't
+  belong in the vocabulary — fold it into a broader term instead. (A drafted
+  "Brain Health" was dropped for exactly this reason; the dementia post is
+  `Longevity` + `Biomarkers`.)
+
+### History — why it's closed
+
+Before consolidation the site had **508 unique tags across 128 posts, 485 of
+them used exactly once**, plus 7 posts with no `tags:` at all. Tags were being
+written as per-post keyword notes (`Enterosalivary Nitrate Pathway`,
+`Four Square Worksheet`, `Chukka Boots`), which made `/tags/` ~508 pages of
+one post each — a taxonomy that grouped nothing. The vocabulary above was
+derived from the real clusters in that set and applied across all 128 posts in
+one pass. **Free-form per-post tagging is what created the problem; that's the
+thing not to reintroduce.** The old tags are recoverable from git history if a
+specific one is ever wanted back.
+
+Verify after any bulk tag change: `hugo --gc --minify`, then
+`find public/tags -mindepth 1 -maxdepth 1 -type d ! -name page | wc -l`
+should equal the vocabulary size. (Beware `ls public/tags | grep -v '^index'`
+— it silently eats the `index-investing` term along with `index.html`.)
 
 ## Deployment
 

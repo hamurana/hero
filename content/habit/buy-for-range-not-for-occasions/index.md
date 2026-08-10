@@ -5,11 +5,9 @@ date: 2026-05-11
 draft: false
 description: "If you were rebuilding a wardrobe from nothing, the sensible filter isn't quality or price. It's whether a piece can dress up *and* down. Anything that only does one of those is a specialist, and specialists are expensive per wear."
 tags:
-  - Versatility Filter
-  - Knit Polo
-  - Navy Blazer
-  - Chinos
-  - Overshirt
+  - Wardrobe System
+  - Simplicity
+  - Spending
 ---
 
 # Buy for Range, Not for Occasions

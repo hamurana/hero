@@ -5,10 +5,8 @@ date: 2026-04-08
 draft: false
 description: "The Old Hollywood cut looks like it needs a stylist and a film crew. It's a scissor cut, a side parting, and the right kind of pomade — and it's genuinely easier in the morning than most modern styles."
 tags:
-  - Side Part
-  - Oil-Based Pomade
-  - Scissor Cut
-  - Hairline Tolerance
+  - Grooming
+  - Simplicity
 ---
 
 # Ask for a 1940s Leading Man

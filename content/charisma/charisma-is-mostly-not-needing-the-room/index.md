@@ -4,11 +4,9 @@ topic: Charisma
 date: 2026-03-31
 description: "Four habits get sold as ways to be magnetic. Look at them together and they're all the same habit wearing different clothes: acting like you don't need the room's approval."
 tags:
-  - Social Mining
-  - Broken Mirror
-  - Owning Silence
-  - First Mover
-  - High-Status Departure
+  - Presence
+  - Status Signalling
+  - Confidence & Self-Concept
 draft: false
 ---
 

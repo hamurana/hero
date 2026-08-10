@@ -4,10 +4,9 @@ topic: Charisma
 date: 2026-04-15
 description: "Audiences work out very quickly whether you came to hand something over or to collect something. Everything else about speaking well sits downstream of which one you actually did."
 tags:
-  - Giving Mindset
-  - Authenticity
-  - Situational Awareness
-  - Story-Centric Talks
+  - Presence
+  - Conversation
+  - Confidence & Self-Concept
 draft: false
 ---
 

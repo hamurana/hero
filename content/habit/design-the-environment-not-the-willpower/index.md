@@ -5,11 +5,9 @@ date: 2026-04-02
 draft: false
 description: "A full-time content creator doesn't touch his phone for the first two or three hours he's awake. Not through discipline — the phone sleeps in another room and there's a separate alarm clock. The cue simply isn't there to resist."
 tags:
-  - Environment Design
-  - Cue Removal
-  - Identity Statements
-  - Male Friendship Collapse
-  - Habit Pairing
+  - Habits & Systems
+  - Discipline
+  - Relationships
 ---
 
 # Design the Environment, Not the Willpower

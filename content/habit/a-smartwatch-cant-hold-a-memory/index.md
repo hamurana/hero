@@ -5,10 +5,9 @@ date: 2026-03-18
 draft: false
 description: "The breaking point was notifications — even the battery warnings. But the reason the Apple Watch got demoted to gym duty rather than replaced is different: you will never keep it. Software support ends, the battery dies unserviceably, and it goes in a drawer."
 tags:
-  - Quartz vs Mechanical
-  - Eco-Drive
-  - Disposability
-  - Heirloom Objects
+  - Watches & Accessories
+  - Durability & Maintenance
+  - Spending
 ---
 
 # A Smartwatch Can't Hold a Memory

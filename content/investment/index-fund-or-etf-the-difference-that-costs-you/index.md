@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-06-09
 description: "Index funds and ETFs holding the same index are nearly the same product. The two things that genuinely separate them aren't on the fact sheet: your country's tax rules, and whether being able to trade all day makes you trade all day."
 tags:
-  - Accumulating vs Distributing
-  - Investor Return Gap
-  - Tax Wrapper
-  - Intraday Trading
+  - ETFs & Funds
+  - Index Investing
+  - Fees & Costs
 draft: false
 ---
 

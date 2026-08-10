@@ -4,10 +4,8 @@ topic: Health
 date: 2026-01-28
 description: "We talk about cancer risk in decades — smoking for twenty years, then lung cancer. The bowel doesn't work on that timescale. Its cancer-risk markers move in **days**, in whichever direction you feed them."
 tags:
-  - Dietary Reversibility
-  - Plant Diversity
-  - Fibre Gap
-  - Colonocyte Fuel
+  - Gut Health
+  - Nutrition
 draft: false
 ---
 

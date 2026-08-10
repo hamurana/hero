@@ -4,10 +4,8 @@ topic: Investment
 date: 2026-06-12
 description: "The moment you name a monthly budget in a car dealership, the negotiation is over and you lost it. Every other variable — price, term, rate, add-ons — becomes adjustable in service of hitting that one number you volunteered."
 tags:
-  - Dealer Rate Markup
-  - Negative Equity
-  - 20/4/10 Rule
-  - Four Square Worksheet
+  - Debt
+  - Spending
 draft: false
 ---
 

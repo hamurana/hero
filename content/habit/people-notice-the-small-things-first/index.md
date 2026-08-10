@@ -5,11 +5,9 @@ date: 2026-05-19
 draft: false
 description: "You can buy the right jacket, match your colours, get the whole thing broadly correct, and still be undone by a hem dragging on the floor. The small details register faster than the big picture, and most of them cost nothing to fix."
 tags:
-  - Sleeve Length
-  - Trouser Break
-  - Pilling
-  - Grooming Details
-  - Micro-Details
+  - Fit & Tailoring
+  - Grooming
+  - Durability & Maintenance
 ---
 
 # People Notice the Small Things First

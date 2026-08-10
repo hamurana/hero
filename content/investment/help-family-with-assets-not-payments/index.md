@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-06-08
 description: "A 24-year-old teacher on $58,000, debt-free, saving 20%, is doing everything right. The finances only look tight once his mother's debt is added — and the fix isn't more sacrifice, it's picking a lever that costs him nothing."
 tags:
-  - Coast FIRE
-  - Roth IRA
-  - Tax-Gain Harvesting
-  - Emergency Fund Sizing
+  - Retirement
+  - Compounding
+  - Relationships
 draft: false
 ---
 

@@ -4,11 +4,8 @@ topic: Health
 date: 2026-05-20
 description: "Roughly three in ten adults worldwide have fat in their liver. Most don't know. It produces no pain, and the early symptoms get filed under stress, age, or a bad night's sleep — while the organ that regulates your blood sugar quietly stops doing it properly."
 tags:
-  - MASLD
-  - Hepatic Insulin Resistance
-  - Waist-to-Height Ratio
-  - Lean MASLD
-  - Liver Enzymes
+  - Metabolic Health
+  - Biomarkers
 draft: false
 ---
 

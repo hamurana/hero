@@ -4,10 +4,9 @@ topic: Charisma
 date: 2026-04-28
 description: "Dressing well isn't about wearing a three-piece suit to the supermarket. It's a simple rule: work out what everyone else will be wearing, then go one step above it. Not two. One."
 tags:
-  - One Notch Above Rule
-  - Oxford Cloth Button-Down
-  - Mechanical Watches
-  - Creating Occasions
+  - Dress Codes
+  - Watches & Accessories
+  - Status Signalling
 draft: false
 ---
 

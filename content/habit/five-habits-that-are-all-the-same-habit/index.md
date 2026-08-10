@@ -5,10 +5,9 @@ date: 2026-03-01
 draft: false
 description: "A shy doctor who never raised her hand ended up enjoying rooms full of strangers, and the change wasn't personality. It was five very small adjustments — and looked at together, they're one adjustment applied in five places."
 tags:
-  - Micro-Pause
-  - Name Echo
-  - Follow-Up Questions
-  - Interested Over Interesting
+  - Conversation
+  - Attention
+  - Habits & Systems
 ---
 
 # Five Habits That Are All the Same Habit

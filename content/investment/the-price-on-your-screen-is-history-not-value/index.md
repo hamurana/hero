@@ -4,10 +4,8 @@ topic: Investment
 date: 2026-06-29
 description: "The number in your brokerage app is the price of the last completed trade. It's not what you'd pay right now, and it's certainly not what the company is worth. Three different numbers, one display, and most investing confusion lives in that gap."
 tags:
-  - Order Book
-  - Intrinsic Value
-  - Discounted Cash Flow
-  - Discount Rate
+  - Valuation
+  - Market Cycles
 draft: false
 ---
 

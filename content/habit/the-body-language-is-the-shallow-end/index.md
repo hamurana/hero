@@ -5,10 +5,9 @@ date: 2026-05-30
 draft: false
 description: "Sit asymmetrically, don't fidget, narrow your eyes on the important line. All of that works a bit. It's also the outermost layer of something with about four layers under it, and the bottom one is the only part that lasts."
 tags:
-  - Non-Reactivity
-  - Response Latency
-  - Walk-Away Power
-  - Layered Confidence
+  - Presence
+  - Emotional Regulation
+  - Confidence & Self-Concept
 ---
 
 # The Body Language Is the Shallow End

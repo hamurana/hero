@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-06-20
 description: "A three-fund starter portfolio for $5,000 is genuinely good advice. The tidy table showing it become $268,954 in thirty years is where the trouble starts — because that number is built on a return assumption nobody can promise you."
 tags:
-  - Expense Ratio
-  - Real vs Nominal Returns
-  - Sector Overlap
-  - Rebalancing
+  - ETFs & Funds
+  - Fees & Costs
+  - Compounding
 draft: false
 ---
 

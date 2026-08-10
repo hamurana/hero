@@ -4,10 +4,8 @@ topic: Investment
 date: 2026-06-05
 description: "Every ETF fact sheet buries one number that predicts your outcome better than the return figures do: the worst three-month period in the fund's history. It's the only number on the page that tests you rather than the fund."
 tags:
-  - Maximum Drawdown
-  - R-Squared
-  - Bid-Ask Spread
-  - Risk Tolerance
+  - Investment Risk
+  - ETFs & Funds
 draft: false
 ---
 

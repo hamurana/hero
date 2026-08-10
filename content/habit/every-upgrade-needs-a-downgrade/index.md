@@ -5,10 +5,9 @@ date: 2026-01-02
 draft: false
 description: "After an 84% pay cut, the rule became: life still has to feel good on a fraction of the money. What came out of that constraint is more useful than most advice written by people who didn't have one."
 tags:
-  - Upgrade-Downgrade Rule
-  - Constraint-Driven Spending
-  - Substitution Game
-  - Curation Over Accumulation
+  - Spending
+  - Simplicity
+  - Habits & Systems
 ---
 
 # Every Upgrade Needs a Downgrade

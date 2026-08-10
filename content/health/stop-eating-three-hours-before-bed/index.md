@@ -4,11 +4,9 @@ topic: Health
 date: 2026-03-03
 description: "The same meal eaten at 9pm raises blood glucose higher, and keeps it elevated longer, than at 9am. Nothing about the food changed. What changed is that your organs had already started their night shift, and eating told them to clock back on."
 tags:
-  - Circadian Rhythm
-  - Peripheral Organ Clocks
-  - Metabolic Flexibility
-  - Autophagy
-  - Acid Reflux
+  - Meal Timing
+  - Sleep
+  - Metabolic Health
 draft: false
 ---
 

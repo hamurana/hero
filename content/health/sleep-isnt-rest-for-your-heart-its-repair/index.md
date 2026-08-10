@@ -3,6 +3,10 @@ title: "Sleep Isn't Rest for Your Heart — It's Repair"
 topic: Health
 date: 2026-07-28
 description: "Most people treat sleep as downtime — the hours where nothing productive happens. Your cardiovascular system disagrees. Overnight is when your blood pressure is supposed to drop, when your blood vessel lining gets a chance to recover, and when your nervous system finally switches out of the fight-or-flight state it's been running in all day. Cut that window short, or spend it fragmented and shallow, and you're not just tired the next morning — you're quietly raising your risk of a heart attack or stroke, whether or not you feel it."
+tags:
+  - Sleep
+  - Cardiovascular Health
+  - Longevity
 ---
 
 {{<lead>}}

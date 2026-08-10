@@ -5,11 +5,9 @@ date: 2026-01-12
 draft: false
 description: "The things that last decades have almost nothing in common except what they lack — no proprietary parts, no sealed housing, no features designed to expire. Durability turns out to be mostly an absence."
 tags:
-  - Buy It For Life
-  - Goodyear Welt
-  - Repairability
-  - Secondhand First
-  - Planned Obsolescence
+  - Durability & Maintenance
+  - Spending
+  - Footwear
 ---
 
 # Simple Things Outlive Clever Ones

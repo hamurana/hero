@@ -4,11 +4,9 @@ topic: Investment
 date: 2026-06-10
 description: "For most goods, raising the price reduces demand. For luxury goods it can raise demand — that's the Veblen effect, and brands have used it for a century. Then they found the edge of it, and the industry shed 50 million customers in two years."
 tags:
-  - Veblen Goods
-  - Brand Fatigue
-  - Resale Market
-  - Pricing Power
-  - Scarcity Model
+  - Status Signalling
+  - Spending
+  - Valuation
 draft: false
 ---
 

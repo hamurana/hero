@@ -4,10 +4,9 @@ topic: Health
 date: 2026-04-21
 description: "You can lose half your kidney function and feel completely normal. The organ has so much spare capacity that it hides its own decline for years — which is exactly why the small, ignorable signals it does produce are worth more than they look."
 tags:
-  - Albuminuria
-  - Hyperfiltration
-  - eGFR
-  - Microvascular Damage
+  - Biomarkers
+  - Metabolic Health
+  - Cardiovascular Health
 draft: false
 ---
 

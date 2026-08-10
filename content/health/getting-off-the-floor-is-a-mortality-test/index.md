@@ -4,11 +4,9 @@ topic: Health
 date: 2026-02-12
 description: "Sit on the floor, then stand back up, without using your hands or knees. In 2,002 adults aged 51–80, the lowest scorers on that task died at several times the rate of the highest scorers. The test takes ten seconds and needs no equipment."
 tags:
-  - Sitting-Rising Test
-  - Type 2 Muscle Fibres
-  - Myokines
-  - Hip Fracture
-  - Anabolic Resistance
+  - Strength Training
+  - Longevity
+  - Biomarkers
 draft: false
 ---
 

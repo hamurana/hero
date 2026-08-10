@@ -4,11 +4,9 @@ topic: Health
 date: 2026-05-21
 description: "The foods that do the most for long-term health are cheap, unglamorous, and eaten on repeat. There's no exotic ingredient on this list. The active mechanism is repetition."
 tags:
-  - Dietary Nitrates
-  - Fermented Foods
-  - Polyphenols
-  - Coffee
-  - Choline
+  - Nutrition
+  - Gut Health
+  - Longevity
 draft: false
 ---
 

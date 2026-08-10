@@ -4,10 +4,9 @@ topic: Health
 date: 2026-05-25
 description: "The diagnostic cutoff for diabetes is a line drawn on a continuum. Your blood vessels never agreed to it. Cardiovascular risk starts climbing once HbA1c passes about 5.5% — well inside the range where you'll be told your results are normal."
 tags:
-  - Prediabetes
-  - Glycation
-  - Eating Frequency
-  - HbA1c Threshold
+  - Metabolic Health
+  - Biomarkers
+  - Meal Timing
 draft: false
 ---
 

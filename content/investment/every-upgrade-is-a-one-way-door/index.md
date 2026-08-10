@@ -4,10 +4,8 @@ topic: Investment
 date: 2026-06-07
 description: "Raising your standard of living is easy and reversing it is brutal. That asymmetry is why people on genuinely good salaries still live paycheque to paycheque — every upgrade was a decision that could only be made once."
 tags:
-  - Diderot Effect
-  - Lifestyle Creep
-  - Hedonic Treadmill
-  - Buying Time
+  - Spending
+  - Cognitive Bias
 draft: false
 ---
 

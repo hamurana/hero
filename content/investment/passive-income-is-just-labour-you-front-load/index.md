@@ -4,11 +4,8 @@ topic: Investment
 date: 2026-06-15
 description: "Nothing on any passive income list is passive on day one. You're buying an income-producing asset with work instead of money — and the only useful way to compare the options is by how long you pay before the payments stop."
 tags:
-  - REITs
-  - High-Yield Savings
-  - Affiliate Commissions
-  - Print on Demand
-  - Digital Products
+  - Income & Career
+  - Compounding
 draft: false
 ---
 

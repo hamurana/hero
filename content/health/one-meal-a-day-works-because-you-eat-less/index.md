@@ -4,11 +4,9 @@ topic: Health
 date: 2026-02-10
 description: "When 139 people with obesity were randomised to a strict eating window or plain calorie restriction for a year, the window added nothing measurable. Not to weight, not to body fat, not to metabolic markers. The fasting wasn't doing the work. The calorie deficit was."
 tags:
-  - Time-Restricted Eating
-  - OMAD
-  - Glucose Tolerance
-  - Meal Frequency
-  - Muscle Protein Synthesis
+  - Meal Timing
+  - Metabolic Health
+  - Nutrition
 draft: false
 ---
 

@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-05-01
 description: "By the time a recession is officially declared, the economy has usually been in one for the better part of a year — and the market has often already turned. Every instinct that says \"wait for confirmation\" is calibrated to information that arrives too late to use."
 tags:
-  - NBER Dating Lag
-  - Recency Bias
-  - Forward-Looking Markets
-  - Rebalancing Triggers
+  - Market Cycles
+  - Cognitive Bias
+  - Index Investing
 draft: false
 ---
 

@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-06-25
 description: "Three years in, $250 a month, and the balance says $11,000. Compounding looks broken. It isn't — you're paying for it in advance, in years, and almost everybody quits during the payment period."
 tags:
-  - Compounding Curve
-  - Rolling Returns
-  - Non-Reactivity
-  - Real Returns
+  - Compounding
+  - Emotional Regulation
+  - Index Investing
 draft: false
 ---
 

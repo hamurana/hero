@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-06-26
 description: "Index fund, mutual fund, hedge fund, ETF. Four names, four sales pitches, one real difference: what they charge you. And the charge predicts your outcome better than the strategy ever does."
 tags:
-  - Expense Ratio
-  - Two and Twenty
-  - SPIVA
-  - Buffett Bet
+  - Fees & Costs
+  - Index Investing
+  - ETFs & Funds
 draft: false
 ---
 

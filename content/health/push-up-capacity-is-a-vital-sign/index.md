@@ -4,10 +4,9 @@ topic: Health
 date: 2026-04-20
 description: "Men who could do 40 or more push-ups had a 96% lower rate of cardiovascular events over the following decade than men who could manage 10 or fewer. The test cost nothing, took two minutes, and predicted risk better than a treadmill."
 tags:
-  - Push-Up Capacity
-  - GLUT4 Translocation
-  - Sarcopenia
-  - Bone Loading
+  - Strength Training
+  - Metabolic Health
+  - Biomarkers
 draft: false
 ---
 

@@ -5,11 +5,9 @@ date: 2026-01-22
 draft: false
 description: "Eleven habits for climbing out of doom-scrolling, from someone who makes videos about digital minimalism and still catches himself scrolling. That admission is worth more than expertise would be."
 tags:
-  - Digital Minimalism
-  - Novelty Seeking
-  - Background Content
-  - Boredom Tolerance
-  - Friction
+  - Attention
+  - Discipline
+  - Habits & Systems
 ---
 
 # Get Bored on Purpose

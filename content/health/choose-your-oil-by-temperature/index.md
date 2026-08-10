@@ -4,11 +4,8 @@ topic: Health
 date: 2026-05-26
 description: "There is no single best cooking oil. There's a right oil for cold dishes, a right oil for everyday frying, and a right oil for high heat — and the most consequential fat in most people's diet isn't the one in their kitchen at all. It's the reused oil in cheap eat-out food."
 tags:
-  - Omega-6 Omega-3 Ratio
-  - Desaturase Competition
-  - Thermal Oxidation
-  - Total Polar Compounds
-  - Smoke Point
+  - Nutrition
+  - Cardiovascular Health
 draft: false
 ---
 

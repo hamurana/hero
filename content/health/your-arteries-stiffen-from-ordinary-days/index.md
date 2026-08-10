@@ -4,11 +4,9 @@ topic: Health
 date: 2026-02-06
 description: "Three hours of uninterrupted sitting measurably reduces your leg arteries' ability to widen. Twice-daily antiseptic mouthwash raises systolic pressure by 2–3 mmHg within a week. Neither feels like a health decision. Both are."
 tags:
-  - Arterial Stiffness
-  - Enterosalivary Nitrate Pathway
-  - Nocturnal Dip
-  - Sedentary Vascular Function
-  - Potassium
+  - Cardiovascular Health
+  - Cardio & Movement
+  - Nutrition
 draft: false
 ---
 

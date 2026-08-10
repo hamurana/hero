@@ -5,10 +5,9 @@ date: 2026-02-09
 draft: false
 description: "There's a story in here about a very fit friend at a conference who could turn heads in a tight shirt. The point isn't that he shouldn't — it's that turning heads and being taken seriously are different goals, and summer makes it easy to pick the wrong one by accident."
 tags:
-  - Message Over Attention
-  - Swim Trunk Cut
-  - Gymwear Boundaries
-  - Sunglasses Shapes
+  - Dress Codes
+  - Status Signalling
+  - Watches & Accessories
 ---
 
 # Dress for the Message, Not the Attention

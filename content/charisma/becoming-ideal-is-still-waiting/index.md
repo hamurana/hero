@@ -4,11 +4,9 @@ topic: Charisma
 date: 2026-01-09
 description: "45% of men aged 18–25 have never approached a woman in person. 62% of Gen Z men have stepped out of dating altogether. Underneath that is a strategy that feels like effort but isn't: become impressive enough that the thing you want arrives on its own."
 tags:
-  - Passive Strategy
-  - Direct Action
-  - Escalation Signals
-  - Playfulness and Forwardness
-  - Clarity of Desire
+  - Confidence & Self-Concept
+  - Relationships
+  - Discipline
 draft: false
 ---
 

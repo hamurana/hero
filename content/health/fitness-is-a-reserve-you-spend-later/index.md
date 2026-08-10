@@ -4,10 +4,8 @@ topic: Health
 date: 2026-02-06
 description: "Across 122,007 adults given treadmill tests, being in the least-fit group carried a mortality risk comparable to — or worse than — coronary artery disease, diabetes, or smoking. And unlike almost every other health variable, the researchers found no upper limit where the benefit stopped."
 tags:
-  - VO2 Max
-  - Physiological Reserve
-  - HIIT
-  - Training Injury Risk
+  - Cardio & Movement
+  - Longevity
 draft: false
 ---
 

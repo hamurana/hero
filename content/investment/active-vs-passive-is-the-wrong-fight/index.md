@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-06-03
 description: "Professional active managers lose to the index. That much is settled. The part nobody puts on the poster: individual investors lose to *both* — and they do it holding the same funds that beat the professionals."
 tags:
-  - Investor Return Gap
-  - SPIVA
-  - Buffett Bet
-  - Core-Satellite
+  - Index Investing
+  - ETFs & Funds
+  - Cognitive Bias
 draft: false
 ---
 

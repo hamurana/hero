@@ -4,11 +4,9 @@ topic: Health
 date: 2026-02-16
 description: "The same person can have thinning bones and hardening arteries at once — calcium leaving the skeleton and arriving in the vessel wall. Adding more calcium doesn't fix that. It's a routing problem, and the protein that does the routing needs a vitamin most people have never been told about."
 tags:
-  - Vitamin K2
-  - Matrix Gla Protein
-  - Osteocalcin
-  - Arterial Calcification
-  - Menaquinone
+  - Nutrition
+  - Cardiovascular Health
+  - Biomarkers
 draft: false
 ---
 

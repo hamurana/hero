@@ -4,10 +4,9 @@ topic: Charisma
 date: 2026-04-27
 description: "Craig's Bond never looks scruffy dressed down, and the reason isn't only fit. It's a rule he keeps: the polo is a casual piece, always. Put on a blazer and he switches to a button-down. That discipline is doing more than it looks like."
 tags:
-  - Polo Discipline
-  - Suede Jacket
-  - Chukka Boots
-  - Colour Discipline
+  - Dress Codes
+  - Colour & Fabric
+  - Footwear
 draft: false
 ---
 

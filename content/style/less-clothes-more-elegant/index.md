@@ -4,11 +4,9 @@ topic: Style
 date: 2026-06-09
 description: "I used to think a fuller closet meant more options. It just meant more noise. Five old Japanese ideas — and a handful of famous little experiments — all point the same way: less stuff, worn on purpose, reads as more put-together than a rail stuffed with maybes."
 tags:
-  - Wardrobe Minimalism
-  - Decision Fatigue
-  - Wabi-Sabi
-  - Kodawari
-  - Enclothed Cognition
+  - Wardrobe System
+  - Simplicity
+  - Colour & Fabric
 ---
 
 {{< lead >}}

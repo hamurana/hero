@@ -5,11 +5,9 @@ date: 2026-01-13
 draft: false
 description: "Feeling stuck is usually a signal that you're overloaded, not that you haven't tried hard enough. Which means the instinctive response — think about it more, sleep on it, run it again in the shower — reliably makes it worse."
 tags:
-  - Cognitive Overload
-  - Separation of Concerns
-  - Theory of Constraints
-  - Dependency Map
-  - Confidence Intervals
+  - Simplicity
+  - Attention
+  - Habits & Systems
 ---
 
 # When You're Stuck, Think Less

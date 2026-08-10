@@ -4,10 +4,9 @@ topic: Health
 date: 2026-03-23
 description: "Across nearly 140,000 people in 17 countries, how hard someone could squeeze a handle predicted death better than their systolic blood pressure. Not because grip matters. Because you cannot fake the decades of loading and feeding that produce it."
 tags:
-  - Grip Strength
-  - PURE Study
-  - Proxy Markers
-  - Protein Requirements
+  - Strength Training
+  - Biomarkers
+  - Longevity
 draft: false
 ---
 

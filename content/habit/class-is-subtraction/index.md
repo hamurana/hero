@@ -5,11 +5,9 @@ date: 2026-05-25
 draft: false
 description: "Almost every signal of class is something removed rather than added. No logo, no raised voice, no scene when you're told no, no performance when nobody's watching. It's mostly an absence, which is why it can't be bought."
 tags:
-  - Inconspicuous Consumption
-  - Signal-to-Noise
-  - Watching Eye Effect
-  - Amygdala Hijack
-  - Listen-to-Talk Ratio
+  - Status Signalling
+  - Etiquette
+  - Conversation
 ---
 
 # Class Is Subtraction

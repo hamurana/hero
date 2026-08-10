@@ -5,10 +5,9 @@ date: 2026-05-13
 draft: false
 description: "Restaurant etiquette gets taught as a set of rules about cutlery and bread. It's really one thing repeated eight ways: whether you're paying attention to anyone other than yourself."
 tags:
-  - Restaurant Etiquette
-  - Treatment of Staff
-  - Reservations
-  - Attention as Manners
+  - Etiquette
+  - Relationships
+  - Presence
 ---
 
 # Dinner Is a Character Test
