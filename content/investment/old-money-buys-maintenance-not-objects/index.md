@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-06-13
 description: "The eight things quietly wealthy families push their children toward before thirty aren't purchases. Seven of them are maintenance habits, and the one object on the list is chosen precisely because it doesn't need replacing."
 tags:
-  - Experiential Purchases
-  - Photoaging
-  - Tailoring
-  - Compounding Habits
+  - Spending
+  - Durability & Maintenance
+  - Status Signalling
 draft: false
 ---
 

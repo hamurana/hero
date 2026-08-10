@@ -5,10 +5,8 @@ date: 2026-01-27
 draft: false
 description: "A lot of young men are grieving a life that ended before they got to it — one income, a house, a pension at sixty. The grief is understandable and the target is odd, because that life had trade-offs nobody mentions and it isn't coming back either way."
 tags:
-  - Geographic Arbitrage
-  - Remote Income
-  - Doomer Narrative
-  - Self-Directed Learning
+  - Income & Career
+  - Cognitive Bias
 ---
 
 # The Game Changed, Not Ended

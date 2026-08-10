@@ -4,11 +4,9 @@ topic: Charisma
 date: 2026-02-21
 description: "You don't have to feel confident first. Acting calm appears to lower cortisol, which then makes you calmer, which makes the acting less necessary. The loop starts wherever you start it."
 tags:
-  - Inverted Vulnerability
-  - Predator Calm
-  - Imperfection Paradox
-  - Vocal Placement
-  - Confidence Flip
+  - Confidence & Self-Concept
+  - Presence
+  - Habits & Systems
 draft: false
 ---
 

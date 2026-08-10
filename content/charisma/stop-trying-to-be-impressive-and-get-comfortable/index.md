@@ -4,11 +4,9 @@ topic: Charisma
 date: 2026-03-30
 description: "George Clooney doesn't appear to be trying to be charming. He appears to be trying to feel good and have the people around him feel good. Everything that reads as charm seems to fall out of that one difference in what he's aiming at."
 tags:
-  - Entry Framing
-  - Punching Up
-  - Self-Deprecation
-  - Laughing Eyes
-  - Eye Contact Rhythm
+  - Confidence & Self-Concept
+  - Presence
+  - Conversation
 draft: false
 ---
 

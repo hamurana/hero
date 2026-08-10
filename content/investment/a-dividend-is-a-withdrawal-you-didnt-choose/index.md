@@ -4,11 +4,9 @@ topic: Investment
 date: 2026-06-09
 description: "Dividend investing isn't an income strategy. It's a withdrawal strategy where the company picks the timing, the amount, and the tax bill. That's worth paying for — but only if you know that's what you're buying."
 tags:
-  - Dividend Irrelevance
-  - Ex-Dividend Price Drop
-  - Safe Withdrawal Rate
-  - Sequence of Returns Risk
-  - Tax Drag
+  - Dividends
+  - Retirement
+  - Fees & Costs
 draft: false
 ---
 

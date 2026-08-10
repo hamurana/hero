@@ -5,10 +5,9 @@ date: 2026-04-30
 draft: false
 description: "Step outside in Italy in a perfectly reasonable outfit and some man getting an espresso will make you look like you didn't try. It's not that he spent more. Several of his advantages are genuinely unavailable to you, and a few are free."
 tags:
-  - Neapolitan Tailoring
-  - Sprezzatura
-  - Warm Neutrals
-  - Climate Constraint
+  - Fit & Tailoring
+  - Colour & Fabric
+  - Wardrobe System
 ---
 
 # You Can Copy the Fit, Not the Weather

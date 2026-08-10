@@ -4,10 +4,9 @@ topic: Charisma
 date: 2026-01-01
 description: "The Thomas Shelby version of composure has a real idea inside it: if people can predict your reactions, they can steer you. It also comes bundled with some advice that will quietly wreck your life. Worth separating the two."
 tags:
-  - Controlled vs Cold
-  - Emotional Predictability
-  - Silence Under Provocation
-  - Fictional Role Models
+  - Emotional Regulation
+  - Presence
+  - Relationships
 draft: false
 ---
 

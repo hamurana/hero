@@ -5,10 +5,9 @@ date: 2026-03-09
 draft: false
 description: "Seven accessories, and the same instruction attached to every one of them: choose for fit and personality, skip the branding. Get the watch sorted first and the rest is small adjustments."
 tags:
-  - Watch Case Size
-  - Slim Wallet
-  - Accessory Restraint
-  - Fit Over Branding
+  - Watches & Accessories
+  - Simplicity
+  - Status Signalling
 ---
 
 # Get the Watch Right, Then Stop

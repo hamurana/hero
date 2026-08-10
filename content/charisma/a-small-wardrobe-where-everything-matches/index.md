@@ -4,11 +4,9 @@ topic: Charisma
 date: 2026-02-18
 description: "Daniel Craig's Bond wardrobe was probably smaller than most people assume. Navy, grey, white, black. No patterns worth mentioning, no logos, nothing that dated. The fit did the work, which is why it aged well rather than badly."
 tags:
-  - Restricted Palette
-  - Canvas Construction
-  - No-Break Trousers
-  - Tailoring First
-  - Daniel Craig
+  - Wardrobe System
+  - Fit & Tailoring
+  - Colour & Fabric
 draft: false
 ---
 

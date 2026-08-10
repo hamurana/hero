@@ -5,11 +5,9 @@ date: 2026-01-26
 draft: false
 description: "Men agonise over shirts and buy trousers almost by accident, which is backwards. Trousers decide roughly 70% of whether you look put together, and almost nobody is thinking about them."
 tags:
-  - Rule of Three
-  - Mid-Rise
-  - Shoe Rotation
-  - Rule of Two
+  - Fit & Tailoring
   - Wardrobe System
+  - Footwear
 ---
 
 # Your Trousers Are Doing 70% of the Work

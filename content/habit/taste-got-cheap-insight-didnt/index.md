@@ -5,10 +5,9 @@ date: 2026-03-16
 draft: false
 description: "We've shifted from buying what we need to buying what says something about us. Two things made that possible, and neither was a change in people — supply chains got cheap, and the internet started delivering taste to you whether you looked for it or not."
 tags:
-  - Taste Economy
-  - Buyer Archetypes
-  - Enabled Creators
-  - Stated vs Revealed Preference
+  - Spending
+  - Cognitive Bias
+  - Status Signalling
 ---
 
 # Taste Got Cheap, Insight Didn't

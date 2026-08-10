@@ -4,10 +4,9 @@ topic: Charisma
 date: 2026-03-16
 description: "Most talks are lost in the first ten seconds, and not because the speaker is bad. It's because they opened with their name, their job title, and some context — and the room quietly switched off before anything started."
 tags:
-  - Pattern Interrupt
-  - Opening Techniques
-  - Big Promise
-  - Visual Action Hook
+  - Conversation
+  - Presence
+  - Attention
 draft: false
 ---
 

@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-05-08
 description: "Five hundred and five companies sounds like diversification. Then you read the sector table, find nearly a third of your money in one industry, and realise the headline number was describing the packaging, not the contents."
 tags:
-  - Sector Concentration
-  - Market-Cap Weighting
-  - Top-10 Concentration
-  - Equal Weight Indexing
+  - Index Investing
+  - Investment Risk
+  - ETFs & Funds
 draft: false
 ---
 

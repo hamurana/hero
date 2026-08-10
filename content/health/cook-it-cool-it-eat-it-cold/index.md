@@ -4,11 +4,9 @@ topic: Health
 date: 2026-04-29
 description: "In a four-month randomised trial, people with fatty liver disease taking resistant starch cut liver fat by 9.08% — and 5.89% of that persisted after adjusting for weight loss. You can manufacture the same compound at home by cooking potatoes or rice and putting them in the fridge."
 tags:
-  - Resistant Starch
-  - Retrogradation
-  - Intrahepatic Triglyceride
-  - Gut-Liver Axis
-  - Visceral Fat
+  - Gut Health
+  - Metabolic Health
+  - Nutrition
 draft: false
 ---
 

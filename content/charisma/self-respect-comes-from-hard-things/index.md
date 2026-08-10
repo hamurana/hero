@@ -4,11 +4,9 @@ topic: Charisma
 date: 2026-01-07
 description: "You can't buy self-respect, and you can't rest your way into it. It seems to show up mostly as a byproduct of doing things that were genuinely difficult."
 tags:
-  - Satisfaction vs Happiness
-  - Sunk Cost Fallacy
-  - Strategic Quitting
-  - Environment Design
-  - Vision Board
+  - Discipline
+  - Confidence & Self-Concept
+  - Cognitive Bias
 draft: false
 ---
 

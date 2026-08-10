@@ -5,11 +5,9 @@ date: 2026-01-28
 draft: false
 description: "Old money isn't a look you can buy, which is inconvenient for everyone selling it. Underneath the aesthetic there are about five habits, and only one of them requires having money already."
 tags:
-  - Principal vs Interest
-  - Generational Preservation
-  - Skill-Building Hobbies
-  - Composure
-  - Stealth Wealth
+  - Compounding
+  - Status Signalling
+  - Income & Career
 ---
 
 # Never Spend the Principal

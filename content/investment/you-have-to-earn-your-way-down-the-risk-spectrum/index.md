@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-05-07
 description: "Investor archetypes can be lined up from most to least evidence-backed. Almost everyone starts somewhere in the middle of that line, having skipped the part where you justify the move. The spectrum isn't a menu — it's a ladder you climb by proving something first."
 tags:
-  - Circle of Competence
-  - Day Trading Losses
-  - Gold Real Returns
-  - ESG Performance
+  - Investment Risk
+  - Index Investing
+  - Cognitive Bias
 draft: false
 ---
 

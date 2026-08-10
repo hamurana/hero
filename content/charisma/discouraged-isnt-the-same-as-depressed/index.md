@@ -4,10 +4,9 @@ topic: Charisma
 date: 2026-03-21
 description: "Feeling flat about how something's going isn't a diagnosis. It's a state, and states move. Treating a bad stretch as a permanent fact about yourself is what turns a rough month into a rough couple of years."
 tags:
-  - Discouragement vs Depression
-  - Reframing Setbacks
-  - Vision as Anchor
-  - Consistency Through Drudgery
+  - Emotional Regulation
+  - Discipline
+  - Confidence & Self-Concept
 draft: false
 ---
 

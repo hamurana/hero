@@ -4,11 +4,9 @@ topic: Charisma
 date: 2026-03-20
 description: "*Before Sunrise* is two people walking around talking until they fall in love. No plot to speak of. It became one of the most successful independent films ever made, which raises a fair question about what makes a conversation grip people."
 tags:
-  - Self-Concept Clarity
-  - Journaling
-  - Candour with Empathy
-  - Vulnerability
-  - Before Sunrise
+  - Confidence & Self-Concept
+  - Conversation
+  - Relationships
 draft: false
 ---
 

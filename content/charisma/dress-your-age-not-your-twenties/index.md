@@ -4,11 +4,9 @@ topic: Charisma
 date: 2026-05-06
 description: "Past thirty the goal quietly changes. It stops being about looking young and starts being about looking like a grown man. Most guys miss the switch and keep dressing the way they did at 23, while everyone around them has started responding to them differently."
 tags:
-  - Fit Over Brand
-  - Structured Jackets
-  - Chelsea Boots
-  - Natural Fabrics
-  - Wardrobe Audit
+  - Fit & Tailoring
+  - Wardrobe System
+  - Footwear
 draft: false
 ---
 

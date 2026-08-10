@@ -5,10 +5,9 @@ date: 2026-01-09
 draft: false
 description: "Most men carry a phone, keys and a wallet. The interesting thing about the five additions below is that almost none of them are for you — they're for the moment when someone nearby needs something and nobody has it."
 tags:
-  - Everyday Carry
-  - Handkerchief
-  - Preparedness as Generosity
-  - Social Utility
+  - Watches & Accessories
+  - Etiquette
+  - Relationships
 ---
 
 # Carry the Thing Nobody Else Has

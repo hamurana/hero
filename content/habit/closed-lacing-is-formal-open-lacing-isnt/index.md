@@ -5,11 +5,8 @@ date: 2026-02-26
 draft: false
 description: "Most men can tell that one dress shoe looks smarter than another and couldn't say why. It's usually not the price. It's how the laces are attached, and once you can see it you can't unsee it."
 tags:
-  - Closed vs Open Lacing
-  - Oxford
-  - Derby
-  - Penny Loafer
-  - Shoe Formality
+  - Footwear
+  - Dress Codes
 ---
 
 # Closed Lacing Is Formal, Open Lacing Isn't

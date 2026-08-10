@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-06-16
 description: "There are fifteen recognisable investor archetypes and they look like fifteen philosophies. They aren't. Sort them by how long they hold, and the philosophies collapse into one variable — with the outcomes lined up neatly alongside it."
 tags:
-  - Holding Period
-  - Day Trading Losses
-  - Medallion Fund
-  - Investor Archetypes
+  - Investment Risk
+  - Index Investing
+  - Cognitive Bias
 draft: false
 ---
 

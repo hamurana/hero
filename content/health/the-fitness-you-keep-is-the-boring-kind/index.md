@@ -4,11 +4,9 @@ topic: Health
 date: 2026-03-12
 description: "Getting in shape is slow. Getting out of shape is fast. The difference isn't the programme — it's that people revert to who they were. Which is why the durable version starts from identity and ends with habits dull enough to survive a bad month."
 tags:
-  - Interval Walking Training
-  - NEAT
-  - Loaded Carries
-  - Identity-Based Habits
-  - Progressive Overload
+  - Cardio & Movement
+  - Strength Training
+  - Habits & Systems
 draft: false
 ---
 

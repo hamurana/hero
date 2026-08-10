@@ -4,10 +4,9 @@ topic: Health
 date: 2026-02-17
 description: "Twenty Americans ate a rural African diet for two weeks. Twenty rural Africans ate an American one. Colonoscopies before and after showed both groups' bowel cancer risk markers moving — in opposite directions. Fourteen days."
 tags:
-  - Butyrate
-  - Colonic Mucosa
-  - Diet Swap Study
-  - Gut Microbiome
+  - Gut Health
+  - Nutrition
+  - Biomarkers
 draft: false
 ---
 

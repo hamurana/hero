@@ -4,10 +4,9 @@ topic: Charisma
 date: 2026-05-12
 description: "Antonio Centeno stopped counting his fragrance bottles somewhere past 700. The real number was over a thousand. He's now selling nearly all of it — and his reasons apply to almost anything people accumulate."
 tags:
-  - Collection Threshold
-  - Capital Tied Up
-  - Constraint and Judgment
-  - Fragrance Degradation
+  - Simplicity
+  - Spending
+  - Wardrobe System
 draft: false
 ---
 

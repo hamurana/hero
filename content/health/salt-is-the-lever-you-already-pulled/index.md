@@ -4,11 +4,9 @@ topic: Health
 date: 2026-05-28
 description: "Cutting salt lowers blood pressure by about 4 mmHg. That's real, and it's also most of what fifty years of public health messaging has offered. The bigger untouched lever is insulin — which tells your kidneys to hold sodium regardless of how little you eat."
 tags:
-  - Sodium Retention
-  - Insulin Resistance
-  - Uric Acid
-  - Nitric Oxide
-  - Salt Sensitivity
+  - Cardiovascular Health
+  - Nutrition
+  - Metabolic Health
 draft: false
 ---
 

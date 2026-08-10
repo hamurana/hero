@@ -4,10 +4,9 @@ topic: Charisma
 date: 2026-01-08
 description: "Most social nerves come down to one quiet belief: that you don't quite belong here. Fix that and the techniques stop mattering, because there's nothing left for them to paper over."
 tags:
-  - Unconditional Belonging
-  - Social Anxiety
-  - Playful Banter
-  - Status-Blind Warmth
+  - Confidence & Self-Concept
+  - Presence
+  - Conversation
 draft: false
 ---
 

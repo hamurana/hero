@@ -4,10 +4,9 @@ topic: Charisma
 date: 2026-01-01
 description: "Plenty of men past 45 have the clothes sorted and still look slightly off. It's usually not the outfit. It's the seven small things worn every single day that nobody ever stops to reassess."
 tags:
-  - Accessory Audit
-  - Visible Branding
-  - Watch Proportions
-  - Coherence Over Matching
+  - Watches & Accessories
+  - Wardrobe System
+  - Status Signalling
 draft: false
 ---
 

@@ -4,10 +4,9 @@ topic: Charisma
 date: 2026-01-20
 description: "You can't cut everyone difficult out of your life. Some of them are your colleagues, some are family. What you can do is stop being confused about which category someone's actually in."
 tags:
-  - Ally vs Acquaintance
-  - Energy Drains
-  - Chronic Critics
-  - Peer Selection
+  - Relationships
+  - Attention
+  - Habits & Systems
 draft: false
 ---
 

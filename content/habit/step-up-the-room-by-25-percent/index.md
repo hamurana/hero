@@ -5,11 +5,9 @@ date: 2026-02-18
 draft: false
 description: "You're not competing with the best-dressed men on the internet. You're competing with the nine or ten other men in whatever room you walk into. Work out the dress code, then go about a quarter above it. That's the entire strategy."
 tags:
-  - Enclothed Cognition
-  - Dress Code Calibration
-  - Interchangeable Wardrobe
-  - Skin Tone Matching
-  - Value Formula
+  - Dress Codes
+  - Wardrobe System
+  - Colour & Fabric
 ---
 
 # Step Up the Room by 25%

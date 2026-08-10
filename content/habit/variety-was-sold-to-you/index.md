@@ -5,10 +5,9 @@ date: 2026-03-17
 draft: false
 description: "The idea that you shouldn't be seen in the same outfit twice is quite recent, and it was sold to you by people who benefit from it. A lot of capable men wear more or less the same thing daily and it hasn't hurt them."
 tags:
-  - Uniform Dressing
-  - Decision Fatigue
-  - Cost Per Wear
-  - Signature Silhouette
+  - Simplicity
+  - Wardrobe System
+  - Spending
 ---
 
 # Variety Was Sold to You

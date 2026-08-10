@@ -4,10 +4,8 @@ topic: Investment
 date: 2026-06-19
 description: "Fund types used to be sorted by who could afford the door. Hedge funds at $100,000 and up, mutual funds at $500–$5,000, index funds somewhere in between. Then ETFs dropped the minimum to $1 and quietly made the whole hierarchy irrelevant for most people."
 tags:
-  - Minimum Investment
-  - Fractional Access
-  - Fund Structures
-  - Sector ETFs
+  - ETFs & Funds
+  - Index Investing
 draft: false
 ---
 

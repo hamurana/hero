@@ -4,11 +4,8 @@ topic: Health
 date: 2026-03-02
 description: "Wear four sleep trackers on the same night and they'll agree on roughly how long you slept. On deep sleep — the metric people actually agonise over — one can report 47 minutes while another reports 81. Same body, same night, a 76% spread."
 tags:
-  - Sleep Staging
-  - Polysomnography
-  - Heart Rate Variability
-  - Wearable Validation
-  - Data Override
+  - Sleep
+  - Biomarkers
 draft: false
 ---
 

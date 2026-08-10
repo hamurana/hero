@@ -4,10 +4,9 @@ topic: Health
 date: 2026-01-14
 description: "Same shoes, same thirty minutes, same person. Split it into three ten-minute walks straight after meals instead of one block at a convenient hour and postprandial glucose drops about 12% — and 22% after the evening meal. The variable that changed was timing."
 tags:
-  - Postprandial Glycaemia
-  - Exercise Timing
-  - Endothelial Shear Stress
-  - Nitric Oxide
+  - Cardio & Movement
+  - Metabolic Health
+  - Cardiovascular Health
 draft: false
 ---
 

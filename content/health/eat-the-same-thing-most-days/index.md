@@ -4,10 +4,9 @@ topic: Health
 date: 2026-02-13
 description: "You make roughly 200 food decisions a day. Each one costs something, and the account is empty by evening — which is exactly when discipline is supposed to hold. The people who stay lean mostly stopped deciding."
 tags:
-  - Decision Fatigue
-  - Dietary Variety
-  - Protein Front-Loading
-  - Meal Rotation
+  - Nutrition
+  - Simplicity
+  - Habits & Systems
 draft: false
 ---
 

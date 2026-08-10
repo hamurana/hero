@@ -4,11 +4,9 @@ topic: Charisma
 date: 2026-05-05
 description: "Most people wait to feel confident before doing the thing, and define confidence as expecting to succeed. That definition guarantees the wait never ends. The workable version is much lower: knowing you'll survive the realistic worst case."
 tags:
-  - Reasonable Worst Case
-  - Five Charisma Types
-  - Belief Loop
-  - Fear in Disguise
-  - Social Reps
+  - Confidence & Self-Concept
+  - Emotional Regulation
+  - Habits & Systems
 draft: false
 ---
 

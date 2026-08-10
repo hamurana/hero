@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-05-04
 description: "Seven of the most expensive purchases people make in their twenties share one feature. In every case, the person selling collected their money whether or not the thing worked. Once you check for that asymmetry, most of these transactions stop being tempting."
 tags:
-  - Incentive Asymmetry
-  - Manufactured Scarcity
-  - Sunk Cost Fallacy
-  - Seven-Day Rule
+  - Spending
+  - Cognitive Bias
+  - Fees & Costs
 draft: false
 ---
 

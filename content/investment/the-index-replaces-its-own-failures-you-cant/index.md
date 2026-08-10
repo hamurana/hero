@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-06-27
 description: "Half the S&P 500 will be gone within a decade. That sounds like an argument against owning it. It's the strongest argument for owning it — because the index sells the failures and buys the replacements automatically, and a portfolio of individual stocks doesn't."
 tags:
-  - Index Turnover
-  - Creative Destruction
-  - Concentration Risk
-  - Human Capital
+  - Index Investing
+  - Investment Risk
+  - Income & Career
 draft: false
 ---
 

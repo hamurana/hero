@@ -4,11 +4,8 @@ topic: Charisma
 date: 2026-05-26
 description: "Ask someone a direct question and something in them goes slightly on guard. Say a thing that's a bit wrong and they'll correct you happily, volunteering more than the question would ever have got. That gap is the whole technique."
 tags:
-  - Elicitation
-  - Bracketing
-  - Disbelief Technique
-  - Correcting the Record
-  - Conversational Ethics
+  - Conversation
+  - Relationships
 draft: false
 ---
 

@@ -4,11 +4,9 @@ topic: Charisma
 date: 2026-02-16
 description: "Roughly 75% of people can't change a tyre. About 25% can't inflate one. These sit on the same list as posture and eye contact for a reason — they're all small competences that quietly change how you move through the world."
 tags:
-  - Style Pyramid
-  - Eye Contact Ratios
-  - Posture
-  - Practical Life-Saving Skills
-  - Defining Success
+  - Presence
+  - Discipline
+  - Habits & Systems
 draft: false
 ---
 

@@ -5,10 +5,9 @@ date: 2026-04-14
 draft: false
 description: "There's a man in Los Angeles who sunbathes in swim trunks and black leather oxfords. Everyone can see why that's wrong and almost nobody applies the same logic one step up — wearing winter shoes with summer clothes and wondering why the outfit feels off."
 tags:
-  - Seasonal Footwear
-  - Espadrilles
-  - Fabric Cheat Code
-  - Sunglasses Etiquette
+  - Footwear
+  - Colour & Fabric
+  - Watches & Accessories
 ---
 
 # Your Shoes Have a Season Too

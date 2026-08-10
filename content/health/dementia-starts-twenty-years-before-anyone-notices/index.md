@@ -4,11 +4,8 @@ topic: Health
 date: 2026-02-16
 description: "Missed bill payments show up in credit records as much as six years before a dementia diagnosis. Written language shifts detectably more than seven years out. The disease is not a condition of your seventies — it's a process that started in your forties and only became visible much later."
 tags:
-  - Preclinical Alzheimer's
-  - Amyloid
-  - Linguistic Markers
-  - Financial Symptoms
-  - Mild Behavioural Impairment
+  - Longevity
+  - Biomarkers
 draft: false
 ---
 

@@ -5,11 +5,9 @@ date: 2026-03-03
 draft: false
 description: "Only about 2% of people take the stairs when there's a lift right next to them. That number isn't really about fitness. It's the share of people who pick the harder option when an easier one is sitting there, and it turns out that habit does something to you."
 tags:
-  - Comfort Crisis
-  - Identity-Shaped Habits
-  - Dopamine Baseline
-  - Misogi
-  - Two Percenters
+  - Discipline
+  - Habits & Systems
+  - Confidence & Self-Concept
 ---
 
 # Take the Stairs, and Not for the Cardio

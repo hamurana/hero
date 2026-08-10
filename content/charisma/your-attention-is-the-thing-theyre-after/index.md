@@ -4,11 +4,9 @@ topic: Charisma
 date: 2026-02-09
 description: "Most of us were taught that strength looks like defending yourself — speaking up, fighting back, proving the point. That habit spends your scarcest thing on people who never earned any of it."
 tags:
-  - Attention as Capital
-  - Non-Reaction
-  - Emotional Sovereignty
-  - Strategic Inaction
-  - Scarcity of Presence
+  - Attention
+  - Emotional Regulation
+  - Presence
 draft: false
 ---
 

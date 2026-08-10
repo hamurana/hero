@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-06-28
 description: "You've picked a figure that will finally make you feel secure. When you reach it, you will pick a new one. That's not a failure of discipline — it's what happens when you outsource a feeling to a number that has no opinion about you."
 tags:
-  - Income-Happiness Plateau
-  - Emergency Fund
-  - Enough
-  - Financial Fragility
+  - Spending
+  - Retirement
+  - Cognitive Bias
 draft: false
 ---
 

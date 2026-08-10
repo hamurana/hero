@@ -4,10 +4,9 @@ topic: Charisma
 date: 2026-01-18
 description: "Trying to look confident almost always fails, because it reads as trying. Looking *comfortable* — anywhere, with anyone — is the thing people actually respond to, and it can't really be performed."
 tags:
-  - Calm as Status Signal
-  - Social Presence
-  - Strategic Humour
-  - Morally Neutral Charisma
+  - Confidence & Self-Concept
+  - Presence
+  - Status Signalling
 draft: false
 ---
 

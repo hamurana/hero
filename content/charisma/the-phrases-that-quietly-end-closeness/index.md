@@ -4,11 +4,9 @@ topic: Charisma
 date: 2026-01-05
 description: "\"Get over it.\" \"I don't care.\" \"Fine.\" Three phrases that end a conversation without ending the relationship on paper — and if you use them often enough with someone close to you, the distance becomes the relationship."
 tags:
-  - Shutdown Phrases
-  - Staircase of Vulnerability
-  - Stoicism as Avoidance
-  - Relationship Repair
-  - Self-Compassion
+  - Relationships
+  - Conversation
+  - Emotional Regulation
 draft: false
 ---
 

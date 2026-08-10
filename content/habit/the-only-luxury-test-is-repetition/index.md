@@ -5,10 +5,9 @@ date: 2026-03-24
 draft: false
 description: "The useful question about an expensive thing isn't whether it impressed you when you bought it. It's whether it's still quietly improving something you do every single day, long after the excitement wore off."
 tags:
-  - Repeated Moments
-  - Friction Reduction
-  - Cost Per Use
-  - Status vs Function
+  - Spending
+  - Durability & Maintenance
+  - Status Signalling
 ---
 
 # The Only Luxury Test Is Repetition

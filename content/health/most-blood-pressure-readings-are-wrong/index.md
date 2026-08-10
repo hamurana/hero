@@ -4,11 +4,8 @@ topic: Health
 date: 2026-02-04
 description: "A cuff two sizes too small adds nearly 20 mmHg. An unsupported arm adds almost 7. A full bladder adds 10 to 15. Stack a few of those and you have a diagnosis of hypertension manufactured entirely by technique."
 tags:
-  - Cuff Size
-  - Arm Position
-  - White Coat Hypertension
-  - Masked Hypertension
-  - Measurement Protocol
+  - Cardiovascular Health
+  - Biomarkers
 draft: false
 ---
 

@@ -4,10 +4,8 @@ topic: Health
 date: 2026-03-17
 description: "In 16,741 older women, the mortality curve flattened at around 7,500 steps a day. The 10,000 figure everyone feels guilty about missing came from a 1960s pedometer's product name — chosen partly because the Japanese character for 10,000 looks like a person walking."
 tags:
-  - Step Count Plateau
-  - VILPA
-  - Sedentary Time
-  - 10000 Steps Myth
+  - Cardio & Movement
+  - Longevity
 draft: false
 ---
 

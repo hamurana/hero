@@ -5,11 +5,9 @@ date: 2026-03-02
 draft: false
 description: "Most men try to solve summer by removing clothes — shorter sleeves, fewer layers, no jacket. The better fix is changing what the clothes are made of, which lets you keep the shape and lose the heat."
 tags:
-  - Linen
-  - Seersucker
-  - Rolled Sleeves
-  - Suede Loafers
-  - Summer Fabrics
+  - Colour & Fabric
+  - Footwear
+  - Dress Codes
 ---
 
 # Summer Style Is a Fabric Problem
