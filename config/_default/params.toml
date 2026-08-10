@@ -100,6 +100,9 @@ fingerprintAlgorithm = "sha512" # Valid values are "sha512" (default), "sha384",
   showWordCount = true
   sharingLinks = [ "linkedin", "twitter", "bluesky", "reddit", "whatsapp", "telegram", "pinterest", "facebook", "email", "line"]
   showZenMode = true
+  # Renders layouts/partials/comments.html at the foot of each article.
+  # Override per-post with `showComments: false` in front matter.
+  showComments = true
 
 [list]
   showHero = true
