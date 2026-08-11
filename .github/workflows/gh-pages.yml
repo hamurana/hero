@@ -47,11 +47,15 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Build site
-        # --baseURL from the Pages setup keeps links correct even if the
-        # repo is renamed or a custom domain is added later.
+        # baseURL deliberately comes from config/_default/hugo.toml
+        # ("https://ncw.co.nz/"), NOT from steps.pages.outputs.base_url.
+        # The Pages API reports the scheme it has on record, which is plain
+        # http:// until "Enforce HTTPS" is ticked in Settings → Pages — and
+        # that http:// then leaks into every absolute URL Hugo emits,
+        # including og:url and the og:image/twitter:image social card. Link
+        # unfurlers (Telegram, Slack, iMessage) are the visible casualty.
         run: |
-          hugo --gc --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
+          hugo --gc --minify
         env:
           HUGO_ENVIRONMENT: production
 
