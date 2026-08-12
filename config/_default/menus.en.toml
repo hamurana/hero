@@ -30,6 +30,11 @@
   weight = 50
 
 [[main]]
+  name = "Tags"
+  pageRef = "tags"
+  weight = 55
+
+[[main]]
   name = "About"
   pageRef = "about"
   weight = 60

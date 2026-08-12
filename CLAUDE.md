@@ -171,10 +171,28 @@ one pass. **Free-form per-post tagging is what created the problem; that's the
 thing not to reintroduce.** The old tags are recoverable from git history if a
 specific one is ever wanted back.
 
+### The `/tags/` page
+
+`layouts/tags/terms.html` overrides the theme's flat alphabetical term list
+with an aggregate view: site-wide totals (terms, tagged posts, assignments,
+average per post — all computed, none hardcoded), then the vocabulary's five
+groups, each tag rendered as a pill sized by post count and sorted count-first.
+`layouts/partials/tag-group.html` renders one group; `content/tags/_index.md`
+supplies the title, description and intro copy; the pill/stat styling is plain
+CSS in `assets/css/custom.css` (novel shapes — see "Known quirks"). It's linked
+from the header nav (`menus.en.toml`, weight 55).
+
+The group→term mapping lives in **`data/tag_groups.toml`** and is *display
+only* — it doesn't define the taxonomy, it just orders it. **If the vocabulary
+changes, update that file too**, or the new term lands under an "Other" heading
+at the bottom of the page (which is the intended tell, not a bug).
+
 Verify after any bulk tag change: `hugo --gc --minify`, then
 `find public/tags -mindepth 1 -maxdepth 1 -type d ! -name page | wc -l`
 should equal the vocabulary size. (Beware `ls public/tags | grep -v '^index'`
-— it silently eats the `index-investing` term along with `index.html`.)
+— it silently eats the `index-investing` term along with `index.html`.) The
+`/tags/` page's own "Tags" stat should match that number, and no "Other"
+group should appear.
 
 ## Deployment
 

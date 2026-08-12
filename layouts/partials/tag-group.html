@@ -1,0 +1,30 @@
+{{/* One heading + pill cloud for a group of taxonomy terms on /tags/.
+  Expects a dict: name (string), description (string), entries (slice of
+  OrderedTaxonomyEntry), maxCount (int, site-wide, so pill sizes stay
+  comparable across groups rather than being rescaled per group). */}}
+{{ $maxCount := .maxCount | default 1 }}
+<section class="tag-group">
+  {{/* Same heading classes as layouts/posts/list.html, minus its first:mt-8
+    — here every h2 is the first child of its own <section>, so that variant
+    would just silently override mt-12 on every group. */}}
+  <h2 class="mt-12 text-2xl font-bold text-neutral-700 dark:text-neutral-300">
+    {{ .name }}
+  </h2>
+  {{ with .description }}
+    <p class="mt-1 text-base text-neutral-500 dark:text-neutral-400">{{ . }}</p>
+  {{ end }}
+  <div class="tag-cloud">
+    {{ range sort .entries "Count" "desc" }}
+      {{/* 0.9rem at the rarest tag up to 1.35rem at the most-used one. */}}
+      {{ $scale := add 0.9 (mul 0.45 (div (float .Count) (float $maxCount))) }}
+      <a
+        class="tag-pill"
+        href="{{ .Page.RelPermalink }}"
+        style="font-size: {{ printf "%.3frem" $scale }}"
+        title="{{ .Count }} {{ if eq .Count 1 }}post{{ else }}posts{{ end }}">
+        <span class="tag-pill__name">{{ .Page.Title }}</span>
+        <span class="tag-pill__count">{{ .Count }}</span>
+      </a>
+    {{ end }}
+  </div>
+</section>
