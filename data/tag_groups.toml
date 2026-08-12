@@ -1,0 +1,86 @@
+# ============================================================================
+# tag_groups.toml — DISPLAY GROUPING FOR /tags/
+# ----------------------------------------------------------------------------
+# Mirrors the controlled vocabulary documented in CLAUDE.md ("Tag taxonomy"):
+# 42 fixed terms in 5 groups. Only layouts/tags/terms.html reads this — it is
+# a presentation grouping, not a taxonomy definition, so nothing here affects
+# how posts are tagged or what /tags/<term>/ pages exist.
+#
+# Names must match the tag strings in post front matter exactly (the template
+# matches on the term page's title). A tag that is missing from this file
+# still renders on the page, collected under an "Other" heading at the end —
+# that heading appearing is the signal that the vocabulary changed and this
+# file needs updating.
+# ============================================================================
+
+[[group]]
+  name = "Mind & Behaviour"
+  description = "How attention, habit and self-concept get built and kept."
+  tags = [
+    "Habits & Systems",
+    "Attention",
+    "Discipline",
+    "Emotional Regulation",
+    "Confidence & Self-Concept",
+    "Cognitive Bias",
+    "Simplicity",
+    "Durability & Maintenance",
+  ]
+
+[[group]]
+  name = "Social"
+  description = "Being read well by other people."
+  tags = [
+    "Conversation",
+    "Presence",
+    "Relationships",
+    "Status Signalling",
+    "Etiquette",
+  ]
+
+[[group]]
+  name = "Style"
+  description = "Clothes as a system rather than a series of purchases."
+  tags = [
+    "Fit & Tailoring",
+    "Wardrobe System",
+    "Colour & Fabric",
+    "Footwear",
+    "Watches & Accessories",
+    "Grooming",
+    "Dress Codes",
+  ]
+
+[[group]]
+  name = "Health"
+  description = "Inputs, training and the markers that tell you it worked."
+  tags = [
+    "Metabolic Health",
+    "Cardiovascular Health",
+    "Gut Health",
+    "Nutrition",
+    "Meal Timing",
+    "Strength Training",
+    "Cardio & Movement",
+    "Sleep",
+    "Longevity",
+    "Biomarkers",
+  ]
+
+[[group]]
+  name = "Money"
+  description = "Owning the market, paying less for it, and staying put."
+  tags = [
+    "Index Investing",
+    "ETFs & Funds",
+    "Fees & Costs",
+    "Investment Risk",
+    "Valuation",
+    "Dividends",
+    "Compounding",
+    "Retirement",
+    "Debt",
+    "Spending",
+    "Income & Career",
+    "Market Cycles",
+  ]
