@@ -4,10 +4,9 @@ topic: Health
 date: 2026-01-16
 description: "The official recommendation is 0.8 g per kilogram. The evidence for maintaining muscle through middle and later life points to roughly double that. That gap — between a floor designed to prevent deficiency and a target designed to preserve function — is one of the largest in everyday nutrition."
 tags:
-  - Anabolic Resistance
-  - Grip Strength Mortality
-  - Protein Leverage Hypothesis
-  - Per-Meal Protein Ceiling
+  - Nutrition
+  - Strength Training
+  - Longevity
 draft: false
 ---
 

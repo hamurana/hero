@@ -4,9 +4,9 @@ topic: Style
 date: 2026-05-11
 description: "A pre-tied bow tie gives itself away by being perfect. Both sides matched, both loops even, sitting dead level all night. Nothing tied by hand looks like that. The small crookedness people try to fix is the entire signal that you tied it yourself."
 tags:
-  - Asymmetry as Authenticity
-  - Fold-Through Step
-  - Tighten by Folds
+  - Dress Codes
+  - Status Signalling
+  - Watches & Accessories
 draft: false
 ---
 

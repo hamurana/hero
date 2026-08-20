@@ -5,10 +5,9 @@ date: 2026-01-29
 draft: false
 description: "Most people tell a story as a report of something that already finished. Switch to *\"so I'm standing there and he walks in\"* and the same story gets noticeably better, immediately, with no other changes. It's the cheapest upgrade available to anyone who talks."
 tags:
-  - Present-Tense Narration
-  - Mid-Sentence Cliffhanger
-  - Burn With No Heat
-  - Talk About Questions
+  - Conversation
+  - Presence
+  - Attention
 ---
 
 {{< lead >}}

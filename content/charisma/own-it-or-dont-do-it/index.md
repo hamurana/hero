@@ -5,10 +5,9 @@ date: 2026-02-11
 draft: false
 description: "There are only two honest positions on anything you do: own it, or stop doing it. The middle option — doing it and hoping nobody finds out — is where most of the low-level awkwardness in a person's life comes from."
 tags:
-  - Elevating Humour
-  - Credit Deflection
-  - Compliment Status Calibration
-  - Calibrated Touch
+  - Conversation
+  - Status Signalling
+  - Etiquette
 ---
 
 {{< lead >}}

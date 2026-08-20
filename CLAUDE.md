@@ -144,32 +144,53 @@ deliberate taxonomy change, not a per-post decision.
 
 Rules that make the vocabulary work:
 
-- **2–4 tags per post**, typically 3. Current state: 128 posts, 354
-  assignments, ~2.8 per post.
+- **2–4 tags per post**, typically 3. Current state: 255 posts, 765
+  assignments, exactly 3 on every post.
 - **Tags are cross-cutting themes, never a restatement of the section.** A
   post in `investment/` tagged only with money terms is fine, but the value
-  of the taxonomy is the crossings — `Status Signalling` spans charisma +
-  habit + investment, `Cognitive Bias` spans investment + habit + charisma,
-  `Spending` spans habit + investment, `Simplicity` spans habit + health +
-  style. Reach for a cross-section tag when one genuinely fits.
-- **Every tag must land on ≥2 posts.** `Dividends` (2) is the current floor
-  and the only term in single digits below 3; it's kept because it has no
+  of the taxonomy is the crossings — `Spending`, `Cognitive Bias` and
+  `Habits & Systems` each land in all five sections; `Status Signalling`
+  spans style + charisma + habit + investment, `Simplicity` spans style +
+  habit + charisma + health, `Grooming` reaches from style into health.
+  Reach for a cross-section tag when one genuinely fits.
+- **Every tag must land on ≥2 posts.** `Meal Timing` (3) is the current
+  floor, followed by `Dividends` (4); both are kept because they have no
   honest parent term. A tag that would apply to exactly one post doesn't
   belong in the vocabulary — fold it into a broader term instead. (A drafted
   "Brain Health" was dropped for exactly this reason; the dementia post is
-  `Longevity` + `Biomarkers`.)
+  `Longevity` + `Biomarkers` + `Cardiovascular Health`.)
+- **Terms carry more than their name suggests, by design.** Holding at 42
+  means some terms are deliberately broad: `Grooming` covers fragrance and
+  shaving as well as hair, and `Watches & Accessories` covers everyday carry
+  — pens, knives, wallets, signet rings. Splitting those out was considered
+  and rejected; don't "fix" it by adding a term.
 
 ### History — why it's closed
 
-Before consolidation the site had **508 unique tags across 128 posts, 485 of
-them used exactly once**, plus 7 posts with no `tags:` at all. Tags were being
-written as per-post keyword notes (`Enterosalivary Nitrate Pathway`,
-`Four Square Worksheet`, `Chukka Boots`), which made `/tags/` ~508 pages of
-one post each — a taxonomy that grouped nothing. The vocabulary above was
-derived from the real clusters in that set and applied across all 128 posts in
-one pass. **Free-form per-post tagging is what created the problem; that's the
-thing not to reintroduce.** The old tags are recoverable from git history if a
-specific one is ever wanted back.
+Before the first consolidation the site had **508 unique tags across 128
+posts, 485 of them used exactly once**, plus 7 posts with no `tags:` at all.
+Tags were being written as per-post keyword notes (`Enterosalivary Nitrate
+Pathway`, `Four Square Worksheet`, `Chukka Boots`), which made `/tags/` ~508
+pages of one post each — a taxonomy that grouped nothing. The vocabulary above
+was derived from the real clusters in that set and applied across all 128
+posts in one pass. **Free-form per-post tagging is what created the problem;
+that's the thing not to reintroduce.** The old tags are recoverable from git
+history if a specific one is ever wanted back.
+
+**It was reintroduced once already.** Commit `4bcd368` added 127 posts, every
+one of them tagged free-form (`Duchenne Smile`, `Volcker Rule`, `Matrix Gla
+Protein`), taking the site to 554 unique tags with 512 used exactly once — the
+original failure mode, at double the scale. A second pass mapped all 127 back
+onto the same 42 terms and topped up 25 original posts that sat below three
+tags. The vocabulary was **not** extended to accommodate them, though the new
+subject matter (fragrance, screening, medications, negotiation, real estate,
+tax, macro) would have justified ~8 new terms; the thin existing terms
+absorbed it instead, which is why several now read broader than their names.
+
+**The failure mode to watch is bulk content additions**, not day-to-day
+tagging — a batch of new posts arriving pre-tagged from somewhere else is how
+this happened both times. After any such commit, audit before building:
+assert every `tags:` entry is one of the 42 in `data/tag_groups.toml`.
 
 ### The `/tags/` page
 

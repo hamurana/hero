@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-06
 description: "Most men replace shoes by buying the same shoe again. The bulky black trainer, the square-toed dress shoe, the heavy brown loafer — twenty years of loyalty to a style that suited a different body and a different wardrobe. Loyalty to an old shoe isn't timeless taste."
 tags:
-  - Replacement Inertia
-  - Gait Change
-  - Role-Based Rotation
-  - Comfort as Excuse
+  - Footwear
+  - Wardrobe System
+  - Cognitive Bias
 draft: false
 ---
 

@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-04-21
 description: "A 25-year-old has put $4,000 into a whole life policy sold to him by a family friend, and wants to know whether to walk away. Wrong question. The $4,000 is spent either way. The only live question is what the *next* eight years of premiums are for."
 tags:
-  - Sunk Cost Fallacy
-  - Surrender Value Schedule
-  - Affinity Selling
-  - Buy Term Invest Difference
+  - Fees & Costs
+  - Cognitive Bias
+  - Investment Risk
 draft: false
 ---
 

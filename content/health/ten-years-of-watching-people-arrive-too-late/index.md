@@ -4,10 +4,9 @@ topic: Health
 date: 2026-04-16
 description: "Fifty to sixty thousand patient encounters in emergency medicine produce a particular kind of pattern recognition: the same preventable diseases arriving on the same trolleys, year after year, from decisions made decades earlier. Here's what that view actually recommends."
 tags:
-  - DASH Trial
-  - Symptom Recognition Delay
-  - Cognitive Reserve After Retirement
-  - Second Opinion Advocacy
+  - Longevity
+  - Cardiovascular Health
+  - Biomarkers
 draft: false
 ---
 

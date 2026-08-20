@@ -5,10 +5,9 @@ date: 2026-05-01
 draft: false
 description: "Most owners aren't short on effort. They're short on a sales process that exists somewhere other than their own memory. Nearly everything that feels like a hiring problem, a marketing problem, or just a bad month traces back to that one gap."
 tags:
-  - Sales Process Documentation
-  - Pipeline Visibility
-  - Feast and Famine Cycle
-  - Owner as Bottleneck
+  - Habits & Systems
+  - Income & Career
+  - Simplicity
 ---
 
 {{< lead >}}

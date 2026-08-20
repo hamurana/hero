@@ -4,10 +4,9 @@ topic: Style
 date: 2026-02-26
 description: "Velcro shoes are fine if you have arthritis. Pyjama trousers are fine if your house is on fire. That's the useful shape of every exception on a list like this — practical, never stylistic. Nobody ever pulled off a studded belt through sheer force of confidence."
 tags:
-  - Practical Exemption
-  - Gimmick vs Fit
-  - Chisel Toe
-  - Untucked Hem Spec
+  - Footwear
+  - Dress Codes
+  - Status Signalling
 draft: false
 ---
 

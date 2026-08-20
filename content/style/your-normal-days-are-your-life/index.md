@@ -4,10 +4,9 @@ topic: Style
 date: 2026-04-21
 description: "The most aging thing most men wear isn't a garment. It's the sentence \"this'll do\" on the way out of the door. Said once it means nothing. Said every day for a decade it becomes a wardrobe, and then a way of being seen."
 tags:
-  - Saved-Wardrobe Fallacy
-  - Standards Drift
-  - Restraint vs Surrender
-  - Broken In vs Broken Down
+  - Wardrobe System
+  - Discipline
+  - Confidence & Self-Concept
 draft: false
 ---
 

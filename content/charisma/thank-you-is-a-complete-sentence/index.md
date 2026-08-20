@@ -5,10 +5,9 @@ date: 2026-05-16
 draft: false
 description: "Someone tells you dinner was wonderful and you say the lamb was overcooked. That reads as modesty and functions as a contradiction — you've just told a guest their judgement was wrong. Thank you is a complete sentence, and refusing to use it is one of the most common small rudenesses there is."
 tags:
-  - Compliment Deflection
-  - Three-Question Honesty Filter
-  - Discovered Not Announced
-  - Conversational Load
+  - Conversation
+  - Etiquette
+  - Confidence & Self-Concept
 ---
 
 {{< lead >}}

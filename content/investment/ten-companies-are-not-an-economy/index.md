@@ -4,11 +4,9 @@ topic: Investment
 date: 2026-01-13
 description: "The top ten stocks now make up **40.8%** of the S&P 500 — against 26.6% at the peak of the dot-com bubble. When \"the market hit a record high,\" what actually happened is that a handful of AI companies had a good day while most of the other 490 went nowhere."
 tags:
-  - Index Concentration
-  - AI Capex Gap
-  - K-Shaped Economy
-  - Entry-Level Displacement
-  - False Diversification
+  - Index Investing
+  - Investment Risk
+  - Market Cycles
 draft: false
 ---
 

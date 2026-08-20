@@ -4,9 +4,9 @@ topic: Health
 date: 2026-01-21
 description: "A glass of water, then straight out the door for a brisk walk, stopping every couple of minutes for twenty squats. Six minutes out, six minutes back. It costs nothing, needs no equipment, and stacks about six separate longevity levers before you've eaten anything."
 tags:
-  - GLUT4 Translocation
-  - Morning Light Circadian Anchor
-  - Habit Stacking
+  - Cardio & Movement
+  - Metabolic Health
+  - Habits & Systems
 draft: false
 ---
 

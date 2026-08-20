@@ -5,10 +5,9 @@ date: 2026-04-06
 draft: false
 description: "Someone with a chronically late friend started booking their tennis court an hour after the time he gave him. The friend turned up \"on time\" and still had to wait. When he was eventually told, his reaction was just: yeah, fair enough. Which is the whole thing — everyone already knows."
 tags:
-  - Chronic Lateness
-  - Private Practice
-  - Casual RSVP
-  - Irish Exit
+  - Etiquette
+  - Relationships
+  - Discipline
 ---
 
 {{< lead >}}

@@ -7,6 +7,7 @@ description: "A lot of young men are grieving a life that ended before they got 
 tags:
   - Income & Career
   - Cognitive Bias
+  - Emotional Regulation
 ---
 
 # The Game Changed, Not Ended

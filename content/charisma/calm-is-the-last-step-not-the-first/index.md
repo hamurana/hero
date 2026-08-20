@@ -5,10 +5,9 @@ date: 2026-02-26
 draft: false
 description: "The unbothered quality people find so appealing isn't a personality setting. It's what's left over when someone has already handled the things that would otherwise be nagging at them. Try to run it as an attitude and it just reads as pretending not to care."
 tags:
-  - One Notch Above
-  - Post-Education Drift
-  - Enclothed Cognition
-  - Walk-Away as Last Step
+  - Confidence & Self-Concept
+  - Presence
+  - Dress Codes
 ---
 
 {{< lead >}}

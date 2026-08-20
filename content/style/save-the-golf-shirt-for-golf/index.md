@@ -4,10 +4,9 @@ topic: Style
 date: 2026-01-21
 description: "A shiny synthetic polo with a logo on the chest is sportswear. It's very good at being sportswear. Worn to the office or out to dinner it reads as company merch, and no amount of fit fixes that. The most common polo mistake there is."
 tags:
-  - Performance Fabric Misuse
-  - Johnny Collar
-  - Tennis Origin
-  - Tuck Decision
+  - Dress Codes
+  - Colour & Fabric
+  - Fit & Tailoring
 draft: false
 ---
 

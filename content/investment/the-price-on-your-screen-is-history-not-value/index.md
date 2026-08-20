@@ -6,6 +6,7 @@ description: "The number in your brokerage app is the price of the last complete
 tags:
   - Valuation
   - Market Cycles
+  - Cognitive Bias
 draft: false
 ---
 

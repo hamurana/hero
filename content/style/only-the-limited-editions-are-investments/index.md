@@ -4,10 +4,9 @@ topic: Style
 date: 2026-03-05
 description: "People buy a Montblanc telling themselves it'll hold its value. Mostly it just doesn't lose much, which is a different thing. The standard Meisterstück drifts up gently. The limited editions are where the actual money moved — and you can't use those."
 tags:
-  - Tool vs Asset
-  - Model Number Coding
-  - Nib Personalisation
-  - Counterfeit Tells
+  - Watches & Accessories
+  - Spending
+  - Cognitive Bias
 draft: false
 ---
 

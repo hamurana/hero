@@ -6,6 +6,7 @@ description: "The most expensive supplement is the one solving a problem you don
 tags:
   - Biomarkers
   - Nutrition
+  - Spending
 draft: false
 ---
 

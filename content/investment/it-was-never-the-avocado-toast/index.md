@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-02-27
 description: "Since 1980, US home prices have risen **551%** while incomes rose **373%**. That gap is the entire argument. Whatever anyone under forty is doing wrong with their money, it is not the reason houses stopped being affordable."
 tags:
-  - Home Price-to-Income Ratio
-  - Structural vs Personal Blame
-  - Job-Hopping Premium
-  - 30/10 Ratio Rule
+  - Spending
+  - Income & Career
+  - Debt
 draft: false
 ---
 

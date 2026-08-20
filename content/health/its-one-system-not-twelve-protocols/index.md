@@ -4,10 +4,9 @@ topic: Health
 date: 2026-05-18
 description: "A 92-year-old arrives in the emergency department having fallen — while dancing, at midnight. In the next bay, a 55-year-old is breathless crossing the waiting room on nine medications. The difference is rarely genetics, and it's never twelve optimisation protocols."
 tags:
-  - Post-Meal Walking
-  - Hearing Loss and Dementia
-  - Stress-Impaired Executive Function
-  - Metabolic-Brain Crosstalk
+  - Longevity
+  - Habits & Systems
+  - Simplicity
 draft: false
 ---
 

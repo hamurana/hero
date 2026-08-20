@@ -5,11 +5,9 @@ date: 2026-03-09
 draft: false
 description: "Here's a strange bit of arithmetic about pressure: we give ourselves roughly thirty percent as long to answer as we'd happily give somebody else. Which means the urgency you feel to respond right now is largely invented, and the two seconds you take will read to everyone else as composure."
 tags:
-  - Response Latency
-  - Sideways Gaze Break
-  - Attention as Currency
-  - Unearned Apology
-  - Fictional Role Models
+  - Presence
+  - Attention
+  - Confidence & Self-Concept
 ---
 
 {{< lead >}}

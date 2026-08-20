@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-02-24
 description: "There's one number that turns spending decisions from vibes into arithmetic: your annual earnings divided by the hours you actually work. Below that rate, paying someone to take a task off you is a straight profit. Most people have never calculated it."
 tags:
-  - Effective Hourly Rate
-  - Time Arbitrage
-  - Marital Wealth Effect
-  - Experiential Purchases
+  - Income & Career
+  - Spending
+  - Relationships
 draft: false
 ---
 

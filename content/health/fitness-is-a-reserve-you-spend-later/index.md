@@ -6,6 +6,7 @@ description: "Across 122,007 adults given treadmill tests, being in the least-fi
 tags:
   - Cardio & Movement
   - Longevity
+  - Biomarkers
 draft: false
 ---
 

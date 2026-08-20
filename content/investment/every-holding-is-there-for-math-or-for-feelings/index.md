@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-05-27
 description: "Go through your portfolio line by line and ask one question of each holding: is this here because the numbers say so, or because of how it makes me feel? Most portfolios are mostly fine. The damage sits in two or three positions bought for comfort."
 tags:
-  - Qualified Dividend Threshold
-  - Fear Hedging
-  - Flat Reserve Per Property
-  - Cost Basis Judgment
+  - Investment Risk
+  - Cognitive Bias
+  - Dividends
 draft: false
 ---
 

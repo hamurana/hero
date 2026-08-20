@@ -6,6 +6,7 @@ description: "In 16,741 older women, the mortality curve flattened at around 7,5
 tags:
   - Cardio & Movement
   - Longevity
+  - Cognitive Bias
 draft: false
 ---
 

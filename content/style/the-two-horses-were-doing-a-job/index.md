@@ -4,10 +4,9 @@ topic: Style
 date: 2026-03-10
 description: "The Levi's patch shows two horses tearing a pair of trousers apart. That isn't decoration. In the 1870s many customers couldn't read, so the claim — riveted, tougher than the cheap ones — had to be made in a picture. It worked. It's still on your jeans."
 tags:
-  - Visual Claim-Making
-  - Backronym Invention
-  - Forgotten Not Hidden
-  - Mythological Borrowing
+  - Status Signalling
+  - Durability & Maintenance
+  - Cognitive Bias
 draft: false
 ---
 

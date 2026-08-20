@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-12
 description: "You spend at least half your life at home, more if you work there, and most people treat those hours as the ones that don't count. Old shirt, sagging joggers, television on by default. It's the largest block of time you have and the least considered."
 tags:
-  - Unobserved Hours
-  - Loungewear Structure
-  - Ritual Punctuation
-  - Attention vs Expenditure
+  - Wardrobe System
+  - Confidence & Self-Concept
+  - Habits & Systems
 draft: false
 ---
 

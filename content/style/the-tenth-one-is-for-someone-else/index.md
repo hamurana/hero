@@ -4,10 +4,9 @@ topic: Style
 date: 2026-04-01
 description: "There's a familiar list of things a man is supposed to buy once — the car, the watch, the suit, the flight turned left. The version worth following ends differently. The last item isn't for you at all, and putting it there changes how the other nine read."
 tags:
-  - Meaning Test
-  - Milestone Anchoring
-  - Generosity Inversion
-  - Research Before Booking
+  - Spending
+  - Relationships
+  - Watches & Accessories
 draft: false
 ---
 

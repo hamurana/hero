@@ -4,10 +4,9 @@ topic: Style
 date: 2026-03-02
 description: "There's a simple rule for spending on nice things: upgrade whatever you handle every single day, and ignore the rest for now. For most people that's the wallet or the morning coffee. The return arrives daily, which is the only kind of return worth saving for."
 tags:
-  - Touch Frequency
-  - Save-But-Not-Forever
-  - Drydown Testing
-  - Quiet Materials
+  - Spending
+  - Watches & Accessories
+  - Simplicity
 draft: false
 ---
 

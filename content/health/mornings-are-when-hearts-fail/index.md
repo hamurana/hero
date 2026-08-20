@@ -4,9 +4,9 @@ topic: Health
 date: 2026-02-26
 description: "Heart attacks are about three times more likely to start at 9am than at 11pm. That clustering isn't coincidence, and it means the symptoms you notice on waking deserve more attention than the same symptoms at any other hour."
 tags:
-  - Circadian MI Peak
-  - Orthopnea and PND
-  - Irregularly Irregular Pulse
+  - Cardiovascular Health
+  - Biomarkers
+  - Sleep
 draft: false
 ---
 

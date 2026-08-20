@@ -4,11 +4,9 @@ topic: Investment
 date: 2026-05-13
 description: "The trading floor is the image everyone has and it's the wrong one. Goldman Sachs turned over $53.5 billion in 2024, and the fastest-growing, most durable slice of it came from the least cinematic activity available: charging rich people an annual fee to look after their money."
 tags:
-  - Recurring Fee Revenue
-  - Underwriting Spread
-  - Volcker Rule
-  - Distribution Moat
-  - Market Making
+  - Valuation
+  - Fees & Costs
+  - Market Cycles
 draft: false
 ---
 

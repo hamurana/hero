@@ -6,6 +6,7 @@ description: "There's one calculation that ranks every way of getting a car: dep
 tags:
   - Debt
   - Spending
+  - Fees & Costs
 draft: false
 ---
 

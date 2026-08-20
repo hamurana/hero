@@ -4,10 +4,9 @@ topic: Style
 date: 2026-03-16
 description: "Churchill wore a navy bow tie with white polka dots almost every day of his public life. In grainy newsprint and newsreel footage, that high-contrast spot was legible when nothing else about him was. It wasn't taste. It was a signal, repeated until it became shorthand."
 tags:
-  - Signature Detail
-  - Self-Caricature Cost
-  - Engineered Habit
-  - Task-Marked Tools
+  - Status Signalling
+  - Watches & Accessories
+  - Confidence & Self-Concept
 draft: false
 ---
 

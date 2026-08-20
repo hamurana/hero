@@ -4,10 +4,9 @@ topic: Style
 date: 2026-03-22
 description: "Nobody is standing there cataloguing your mistakes. They register something and think slightly less of you, and if you asked them why they couldn't tell you. Cargo shorts loaded with objects make a man look lopsided. The viewer doesn't think \"asymmetry\". They just think *hm*."
 tags:
-  - Preconscious Signals
-  - Shirt Collar Gap
-  - Price Signalling Fallacy
-  - Deliberate Rule-Breaking
+  - Status Signalling
+  - Fit & Tailoring
+  - Presence
 draft: false
 ---
 

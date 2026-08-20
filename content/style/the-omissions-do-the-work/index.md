@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-26
 description: "Most of what separates a well-dressed man from someone in expensive clothes isn't a purchase. It's a series of things left out — the logo, the matching set, the trendy haircut, the pocket square he decided not to bother with. Subtraction does more than anything on a receipt."
 tags:
-  - Subtraction as Signal
-  - Dress Code Literalism
-  - Matching Set Tell
-  - Haircut Datedness
+  - Simplicity
+  - Status Signalling
+  - Dress Codes
 draft: false
 ---
 

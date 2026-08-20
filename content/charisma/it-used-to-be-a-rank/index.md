@@ -5,11 +5,9 @@ date: 2026-05-11
 draft: false
 description: "\"Gentleman\" wasn't a compliment originally. It was a legal category — the bottom rung of the English landed gentry, below an Esquire, above a Yeoman, and available only to men with a blood connection to nobility. You couldn't earn it. That it now means something you choose daily is one of the better things that's happened to a word."
 tags:
-  - Gentleman as Legal Rank
-  - Gentlemen vs Players
-  - Phone Presence Effect
-  - Name Recall
-  - Posture and Confidence
+  - Status Signalling
+  - Presence
+  - Etiquette
 ---
 
 {{< lead >}}

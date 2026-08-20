@@ -4,10 +4,9 @@ topic: Style
 date: 2026-02-13
 description: "Levi's have been making jeans since 1853 and naming them at random ever since. The numbers aren't a sequence, they don't ascend by anything, and they've been reshuffled across decades. Stop reading them as information. Sort the whole range by fit instead and it collapses into something simple."
 tags:
-  - Fit Over Model Number
-  - Elastane Blends
-  - Athletic Fit
-  - Wash Versatility
+  - Fit & Tailoring
+  - Colour & Fabric
+  - Wardrobe System
 draft: false
 ---
 

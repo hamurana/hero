@@ -5,11 +5,9 @@ date: 2026-05-27
 draft: false
 description: "You can win an argument and end up with an enemy, which is a bad trade you make instantly and pay for slowly. The skill worth having isn't out-arguing an aggressive person. It's coming out of it with your point intact and the relationship still there."
 tags:
-  - Upward Inflection
-  - Good-Faith Rephrasing
-  - Hidden Premise
-  - Yes-But Validation
-  - Straw Man Reflection
+  - Conversation
+  - Cognitive Bias
+  - Emotional Regulation
 ---
 
 {{< lead >}}

@@ -5,10 +5,9 @@ date: 2026-04-21
 draft: false
 description: "There's the calm that says \"no problem\" when someone's twenty short, and the calm that says \"agreed price, or no deal.\" They look identical from outside — same level voice, same unbothered face. One of them teaches people your line moves."
 tags:
-  - No-Deal Calm
-  - Three-Part Agreement
-  - Intent as Red Herring
-  - Walk-Away Credibility
+  - Emotional Regulation
+  - Conversation
+  - Confidence & Self-Concept
 ---
 
 {{< lead >}}

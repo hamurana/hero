@@ -4,10 +4,9 @@ topic: Health
 date: 2026-02-11
 description: "Up to **80% of visible facial aging** is attributable to sun exposure rather than to the passage of time. Which means the multi-billion-pound industry treating the surface is largely working downstream of two things: ultraviolet light, and what's happening inside your body."
 tags:
-  - Photoaging UV Attribution
-  - Glycation and AGEs
-  - Collagen Synthesis Substrate
-  - Skincare Minimalism
+  - Longevity
+  - Grooming
+  - Nutrition
 draft: false
 ---
 

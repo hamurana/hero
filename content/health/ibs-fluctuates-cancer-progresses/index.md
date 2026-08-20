@@ -4,9 +4,9 @@ topic: Health
 date: 2026-02-01
 description: "The symptoms overlap almost completely, which is exactly why people panic. The distinguishing feature isn't any individual symptom — it's the shape over time. IBS waxes and wanes for years. Bowel cancer gets steadily worse."
 tags:
-  - Red Flag Symptoms
-  - FIT Test Triage
-  - Symptom Pattern vs Individual Symptom
+  - Gut Health
+  - Biomarkers
+  - Longevity
 draft: false
 ---
 

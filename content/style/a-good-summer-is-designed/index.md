@@ -4,10 +4,9 @@ topic: Style
 date: 2026-01-30
 description: "Everyone waits all year for summer and then spends it doing exactly what they do in February, in slightly better weather. The same bars, the same routine, the same evenings on a phone. September arrives regardless. The only variable is whether anything happened first."
 tags:
-  - Anchor Memory
-  - Deliberate Seasons
-  - Hosting Obligation
-  - Interested Over Interesting
+  - Relationships
+  - Habits & Systems
+  - Presence
 draft: false
 ---
 

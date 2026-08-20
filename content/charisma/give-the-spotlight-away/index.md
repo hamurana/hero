@@ -5,10 +5,9 @@ date: 2026-01-13
 draft: false
 description: "Most people treat a conversation as a small competition for attention. The ones everybody likes are doing the opposite — handing the attention over, on purpose, repeatedly. It reads as warmth. It's actually just generosity with the floor."
 tags:
-  - Duchenne Smile
-  - Hidden Compliment Tease
-  - Energy Elevation
-  - Phrase Echoing
+  - Conversation
+  - Presence
+  - Relationships
 ---
 
 {{< lead >}}

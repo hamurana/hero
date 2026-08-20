@@ -4,10 +4,9 @@ topic: Style
 date: 2026-02-19
 description: "The most expensive thing in most wardrobes is the discounted jacket with shoulders slightly too wide. It cost less and it gets worn twice a year. Price per wear is the only honest measure, and \"almost right\" always loses it."
 tags:
-  - Price Per Wear
-  - Purchase Filters
-  - Texture Over Pattern
-  - Capsule Formula
+  - Spending
+  - Fit & Tailoring
+  - Wardrobe System
 draft: false
 ---
 

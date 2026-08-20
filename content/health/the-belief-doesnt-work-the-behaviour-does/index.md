@@ -4,10 +4,9 @@ topic: Health
 date: 2026-02-23
 description: "People holding more positive beliefs about growing older lived on average **7.5 years longer** — a gap traced to attitudes recorded as much as 23 years earlier. That's larger than what's typically attributed to lower blood pressure. And it does nothing at all on its own."
 tags:
-  - Self-Perceptions of Aging
-  - Behavioral Mediation
-  - Will to Live
-  - Stereotype Embodiment
+  - Longevity
+  - Confidence & Self-Concept
+  - Habits & Systems
 draft: false
 ---
 

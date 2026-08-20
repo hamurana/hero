@@ -4,9 +4,9 @@ topic: Health
 date: 2026-05-05
 description: "Pooled across studies covering close to two million people, every additional 10 g of fibre eaten daily was associated with roughly **10% lower colorectal cancer risk** — with no threshold where the benefit stopped. Most people in the UK and US eat about half the recommended minimum."
 tags:
-  - Butyrate Colonocyte Fuel
-  - Aune 2011 Dose-Response
-  - Fibre Ramp-Up Bloating
+  - Gut Health
+  - Nutrition
+  - Longevity
 draft: false
 ---
 

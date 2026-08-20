@@ -6,6 +6,7 @@ description: "Raising your standard of living is easy and reversing it is brutal
 tags:
   - Spending
   - Cognitive Bias
+  - Discipline
 draft: false
 ---
 

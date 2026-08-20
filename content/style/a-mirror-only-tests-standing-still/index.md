@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-05
 description: "Everything fits when you're standing in front of a mirror with your shoulders back. Then you sit down, reach for something, climb a flight of stairs, and the clothes tell the truth. Eight ordinary movements will tell you more about fit than any amount of standing still."
 tags:
-  - Movement Testing
-  - Jacket Collar Gap
-  - Closet Revealed Preference
-  - Shoulder Irreversibility
+  - Fit & Tailoring
+  - Wardrobe System
+  - Durability & Maintenance
 draft: false
 ---
 

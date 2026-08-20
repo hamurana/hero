@@ -4,10 +4,9 @@ topic: Style
 date: 2026-02-11
 description: "The understated watch look isn't bought with money. It's bought with restraint — a clean dial, a slim case, no shouting. A $250 Timex and a $15,000 Cartier read almost identically across a room. What separates them is what happens when someone gets close."
 tags:
-  - Design Restraint
-  - Price Ladder
-  - Belonging Fallacy
-  - Hand-Finished Dials
+  - Watches & Accessories
+  - Status Signalling
+  - Spending
 draft: false
 ---
 

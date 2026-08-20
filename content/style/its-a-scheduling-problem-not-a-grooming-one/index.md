@@ -4,10 +4,9 @@ topic: Style
 date: 2026-03-23
 description: "Nobody fails at grooming through lack of standards. They fail by only ever noticing the problem once it's already visible, in a mirror, on the way out. Everything below is solved by one recurring slot in the week and a drawer with the right tools."
 tags:
-  - Scheduled Maintenance
-  - Eyebrow Signalling
-  - Post-30 Hair Migration
-  - Neck Growth Window
+  - Grooming
+  - Habits & Systems
+  - Discipline
 draft: false
 ---
 

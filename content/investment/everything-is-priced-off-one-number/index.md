@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-05-11
 description: "One committee sets the price of borrowing money overnight, and every other price in finance arranges itself around it. Understand that single number and most market commentary stops sounding like weather reporting."
 tags:
-  - Expectations vs Announcements
-  - Quantitative Easing
-  - Discount Window
-  - Asset Price Inequality
+  - Market Cycles
+  - Valuation
+  - Investment Risk
 draft: false
 ---
 

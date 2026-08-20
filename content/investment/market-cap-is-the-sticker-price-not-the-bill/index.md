@@ -5,6 +5,8 @@ date: 2026-06-11
 description: "Two companies both \"worth\" $500 million can cost wildly different amounts to buy. Market cap prices the equity. Enterprise value prices the business — and the gap between them is where the debt is hiding."
 tags:
   - Valuation
+  - Debt
+  - Investment Risk
 draft: false
 ---
 

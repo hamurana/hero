@@ -4,10 +4,9 @@ topic: Style
 date: 2026-03-09
 description: "These aren't two versions of the same appliance. An iron uses heat and pressure to stretch fabric flat and hold it there. A steamer uses moisture and gravity to let fibres relax on a hanger. Different physics, different jobs — and shops sell them as alternatives."
 tags:
-  - Pressure vs Moisture
-  - Crease Setting
-  - Pile Crushing
-  - Seam Loosening
+  - Durability & Maintenance
+  - Colour & Fabric
+  - Simplicity
 draft: false
 ---
 

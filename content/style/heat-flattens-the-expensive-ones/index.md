@@ -4,10 +4,9 @@ topic: Style
 date: 2026-01-24
 description: "The richest bottle you own is probably your worst summer fragrance. Elixirs and parfum flankers are built with weight, and weight is exactly what heat destroys. In July they turn syrupy and close. The cheaper citrus sitting next to them holds up all day."
 tags:
-  - Heat Projection
-  - Elixir Concentration
-  - Skin Scent Mismatch
-  - Polarising Sampling
+  - Grooming
+  - Presence
+  - Spending
 draft: false
 ---
 

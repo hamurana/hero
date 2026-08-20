@@ -4,10 +4,9 @@ topic: Style
 date: 2026-02-10
 description: "Every everyday-carry list is really fifteen answers to fifteen problems. Most people read it as a shopping list and end up with a heavier bag and the same frustrations. The useful move is smaller: name the two or three things that actually annoy you, then buy only those."
 tags:
-  - Pain-Point Purchasing
-  - USB-C Standardisation
-  - Disclosed Product Flaws
-  - Over-Engineered Buying
+  - Watches & Accessories
+  - Spending
+  - Simplicity
 draft: false
 ---
 

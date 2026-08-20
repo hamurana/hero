@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-01-19
 description: "Pay off the mortgage or invest the spare cash? The answer is almost entirely determined by one number you already know — your interest rate — and the two rules that fall out of it: the lower the rate the more investing wins, and the longer your horizon the more investing wins."
 tags:
-  - Amortization vs Compounding
-  - Front-Loaded Interest
-  - Risk-Free Return Equivalence
-  - Biweekly Payments
+  - Debt
+  - Compounding
+  - Index Investing
 draft: false
 ---
 

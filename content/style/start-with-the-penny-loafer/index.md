@@ -4,10 +4,9 @@ topic: Style
 date: 2026-04-13
 description: "If you own no loafers, the decision is already made for you. Buy penny loafers, in ox blood or dark brown, and you have a shoe that goes with a casual suit in the afternoon and with jeans the same evening. Everything else is a variation."
 tags:
-  - Lindy Effect
-  - Loafer Formality Ladder
-  - Low Vamp
-  - Denim Compatibility
+  - Footwear
+  - Dress Codes
+  - Wardrobe System
 draft: false
 ---
 

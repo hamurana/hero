@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-13
 description: "Stand at a mirror in an outfit that feels slightly off and put one hand over your belt. If everything suddenly improves, you've found it. The belt sits at the exact centre of your body, and the wrong one cuts you into two blocks."
 tags:
-  - Waist Bisection
-  - Middle Hole Rule
-  - Beltless Silhouette
-  - Harmony Not Duplication
+  - Fit & Tailoring
+  - Watches & Accessories
+  - Wardrobe System
 draft: false
 ---
 

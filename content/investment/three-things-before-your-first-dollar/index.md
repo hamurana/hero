@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-04-12
 description: "Most beginner investing advice starts with which fund to buy. That's the fourth question. Three things come first, and getting them wrong makes the fund choice irrelevant."
 tags:
-  - Guaranteed Return Debt Payoff
-  - Forced Selling Risk
-  - Expense Ratios
-  - Small Balance Fallacy
+  - Debt
+  - Fees & Costs
+  - Index Investing
 draft: false
 ---
 

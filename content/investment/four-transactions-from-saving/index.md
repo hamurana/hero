@@ -4,11 +4,9 @@ topic: Investment
 date: 2026-01-12
 description: "Someone earning $85,000 breaking even isn't a lifestyle problem. In one real case the entire gap between breaking even and saving properly came to about **four discretionary transactions a month**. That's a targeting problem, and the fix is sequencing rather than sacrifice."
 tags:
-  - Transaction Logging
-  - Order of Operations
-  - Sustainable Cuts
-  - Lifestyle Inflation
-  - Variable Income Budgeting
+  - Spending
+  - Habits & Systems
+  - Income & Career
 draft: false
 ---
 

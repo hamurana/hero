@@ -7,6 +7,7 @@ description: "Most men can tell that one dress shoe looks smarter than another a
 tags:
   - Footwear
   - Dress Codes
+  - Status Signalling
 ---
 
 # Closed Lacing Is Formal, Open Lacing Isn't

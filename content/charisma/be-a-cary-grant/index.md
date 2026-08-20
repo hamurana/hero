@@ -5,10 +5,9 @@ date: 2026-04-10
 draft: false
 description: "Most of the code isn't complicated, it just doesn't get passed down anymore. Small deliberate choices, a bit of restraint, and treating people decently. In an era loud with people telling men to dominate something, the more interesting model is the one who never needed to raise his voice."
 tags:
-  - Understated Wedding Dress
-  - Heirloom Watch
-  - Standing Barber Appointment
-  - Restraint Over Display
+  - Status Signalling
+  - Etiquette
+  - Simplicity
 ---
 
 {{< lead >}}

@@ -6,6 +6,7 @@ showHero: false
 
 Tags are a **fixed vocabulary**, not free-form keywords — a small closed set,
 reused deliberately, so that a tag actually gathers a body of posts instead of
-labelling one. Most posts carry three. The useful ones are the crossings:
-*Status Signalling* runs through charisma, habit and investment; *Simplicity*
-through habit, health and style.
+labelling one. Every post carries three. The useful ones are the crossings:
+*Spending*, *Cognitive Bias* and *Habits & Systems* each reach all five
+sections; *Status Signalling* ties style to charisma, and *Grooming* runs from
+style into health.

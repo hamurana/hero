@@ -4,10 +4,9 @@ topic: Style
 date: 2026-01-07
 description: "When an outfit feels slightly wrong, almost everyone adds something. A bolder belt, a second bracelet, a patterned pocket square. The fix is nearly always the opposite — find the one detail creating the noise and remove it. Restraint reads as confidence; adding reads as trying."
 tags:
-  - Removal Over Addition
-  - Transition Reset
-  - Sit Test
-  - Night-Before Preparation
+  - Simplicity
+  - Wardrobe System
+  - Confidence & Self-Concept
 draft: false
 ---
 

@@ -5,6 +5,8 @@ date: 2026-06-18
 description: "Price-to-book compares a company's market price to what it owns on paper. The catch is that roughly 92% of what modern companies are worth never appears on paper — so for most of the market, the ratio measures the wrong thing entirely."
 tags:
   - Valuation
+  - Investment Risk
+  - Cognitive Bias
 draft: false
 ---
 

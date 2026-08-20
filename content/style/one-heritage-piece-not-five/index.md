@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-18
 description: "The men who get this wrong most often are the ones who dress well. Tweed jacket, checked shirt, pleated trousers, heavy brogues, wide belt, traditional watch — every item defensible, all of them at once, and the result stops reading as timeless and starts reading as preserved."
 tags:
-  - Heritage Overload
-  - Proportion Drift
-  - Near-Face Colour Test
-  - Final Ten Per Cent
+  - Wardrobe System
+  - Simplicity
+  - Status Signalling
 draft: false
 ---
 

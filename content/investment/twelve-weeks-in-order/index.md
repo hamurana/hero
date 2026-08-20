@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-05-14
 description: "Most people don't struggle with money because the maths is hard. They struggle because there's no plan and no order — so they invest while carrying 21% card debt, or budget for three weeks and stop. Here's a 90-day sequence where each step only works because the previous one happened."
 tags:
-  - Pay Yourself First
-  - APR Negotiation
-  - Written Goal Accountability
-  - Ninety-Day Reset
+  - Spending
+  - Habits & Systems
+  - Debt
 draft: false
 ---
 

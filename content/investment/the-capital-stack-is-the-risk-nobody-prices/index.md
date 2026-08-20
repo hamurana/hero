@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-01-31
 description: "Most people think risk means \"how much could this drop.\" It doesn't. Risk is where you stand in the queue when something fails — and almost nobody checks their place in that queue before wiring the money."
 tags:
-  - Capital Stack
-  - Debt vs Equity Position
-  - Counterparty Vetting
-  - Cost of Waiting
+  - Investment Risk
+  - Debt
+  - Valuation
 draft: false
 ---
 

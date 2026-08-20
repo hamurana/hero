@@ -5,10 +5,9 @@ date: 2026-02-06
 draft: false
 description: "Walk into a room like you owe it an explanation and people will start looking for one. Most of what gets read as low confidence isn't nerves at all. It's the quiet assumption that you're being assessed, leaking out through six small habits."
 tags:
-  - Reflexive Apology
-  - Permission-Seeking Speech
-  - Story Over Flex
-  - Contrarianism as Performance
+  - Confidence & Self-Concept
+  - Conversation
+  - Status Signalling
 ---
 
 {{< lead >}}

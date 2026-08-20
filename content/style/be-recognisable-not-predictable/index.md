@@ -4,10 +4,9 @@ topic: Style
 date: 2026-01-27
 description: "Here's the rule almost nobody applies: stop dressing like a different man every day. Blazer and good shoes on Tuesday, faded tee and worn trainers on Wednesday. The clothes aren't the problem. The inconsistency is, because it means nobody ever forms a picture of you."
 tags:
-  - Style Language
-  - Consistency as Trust
-  - Simple vs Forgotten
-  - Shoes as Evidence
+  - Wardrobe System
+  - Status Signalling
+  - Confidence & Self-Concept
 draft: false
 ---
 

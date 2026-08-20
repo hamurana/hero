@@ -7,6 +7,7 @@ description: "The Old Hollywood cut looks like it needs a stylist and a film cre
 tags:
   - Grooming
   - Simplicity
+  - Habits & Systems
 ---
 
 # Ask for a 1940s Leading Man

@@ -4,10 +4,9 @@ topic: Style
 date: 2026-02-23
 description: "The best compliment isn't about the jacket. It's that somebody remembers you looked excellent and can't recall a single item you had on. That's the whole target, and it's the opposite of how most people shop — which is for the piece somebody will mention."
 tags:
-  - Four Neutrals
-  - Alteration Budget
-  - Unfamiliar Not Uncomfortable
-  - Fully-Fashioned Knit
+  - Wardrobe System
+  - Colour & Fabric
+  - Fit & Tailoring
 draft: false
 ---
 

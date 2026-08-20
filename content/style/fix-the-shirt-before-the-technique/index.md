@@ -4,10 +4,9 @@ topic: Style
 date: 2026-04-02
 description: "If your shirt comes untucked a dozen times a day, no tucking trick is going to save you. The fabric spilling over your belt isn't a technique problem — it's too much shirt, cut too short, worn slightly crooked. Sort those three and you stop thinking about it."
 tags:
-  - Gig Line
-  - Shirt Tail Length
-  - Excess Fabric
-  - Shirt Stays
+  - Fit & Tailoring
+  - Wardrobe System
+  - Dress Codes
 draft: false
 ---
 

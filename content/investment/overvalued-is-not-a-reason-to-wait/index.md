@@ -4,11 +4,9 @@ topic: Investment
 date: 2026-02-11
 description: "People called the market overvalued in 2012, when the S&P 500 sat around 1,400. It's near 6,000 now. Being right that something looks expensive and being right about what to do next are completely different skills, and only one of them pays."
 tags:
-  - Just Keep Buying
-  - Back-Loaded Returns
-  - Three-Fund Portfolio
-  - Sector-Relative P/E
-  - Tax-Loss Harvesting
+  - Index Investing
+  - Valuation
+  - Market Cycles
 draft: false
 ---
 

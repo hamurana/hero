@@ -5,11 +5,9 @@ date: 2026-02-18
 draft: false
 description: "Confidence isn't having no flaws. It isn't even feeling secure. It's being alright with people seeing the thing you'd rather they didn't. Which is why fixing the thing so rarely fixes anything."
 tags:
-  - Insecurity Tax
-  - Owned vs Defensive Disclosure
-  - Persona as Shield
-  - Looksmaxxing
-  - Environment Over Character
+  - Confidence & Self-Concept
+  - Status Signalling
+  - Spending
 ---
 
 {{< lead >}}

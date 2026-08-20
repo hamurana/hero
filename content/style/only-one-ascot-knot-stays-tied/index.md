@@ -4,10 +4,9 @@ topic: Style
 date: 2026-01-15
 description: "Most people who try an ascot once and abandon it hit the same problem: by lunchtime it has gone slack and there's nothing to be done about it. That's a knot problem, not an ascot problem. One of the three knots holds all day. The other two can't."
 tags:
-  - Modified Four-in-Hand
-  - Knot Retention
-  - Dye Transfer
-  - Half-Ascot Flatness
+  - Dress Codes
+  - Watches & Accessories
+  - Colour & Fabric
 draft: false
 ---
 

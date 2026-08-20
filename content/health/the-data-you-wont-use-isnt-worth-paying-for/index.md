@@ -4,9 +4,9 @@ topic: Health
 date: 2026-01-26
 description: "A Whoop subscription runs $30 a month — $360 a year, indefinitely. A Fitbit Air is $100 once. The interesting question isn't which measures more. It's whether you will ever act on the difference, because most people never do."
 tags:
-  - Wearable Calorie Error Margin
-  - Sleep Staging Validation Gap
-  - Behaviour-Change Tool Framing
+  - Biomarkers
+  - Sleep
+  - Spending
 draft: false
 ---
 

@@ -4,10 +4,9 @@ topic: Style
 date: 2026-03-18
 description: "Every finger comes with its own borrowed meaning — love, power, wealth, balance. All of it is interesting and none of it survives contact with a pair of latex gloves or a steering wheel. Choose by what your hands do first, and let symbolism pick between whatever's left."
 tags:
-  - Vena Amoris
-  - Occupational Constraint
-  - Pinky Stacking
-  - Tan Line Tell
+  - Watches & Accessories
+  - Status Signalling
+  - Simplicity
 draft: false
 ---
 

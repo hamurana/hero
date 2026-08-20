@@ -5,11 +5,9 @@ date: 2026-03-05
 draft: false
 description: "Turning the volume down on sadness turns it down on everything. Clarity goes. So does joy, closeness, and any sense of what you actually want. There's no dial that only affects the feelings you'd rather not have."
 tags:
-  - Selective Numbing
-  - Shame as Stabiliser
-  - Grinding as Avoidance
-  - Needs-Behind-Wants Ladder
-  - Fear Question
+  - Emotional Regulation
+  - Discipline
+  - Confidence & Self-Concept
 ---
 
 {{< lead >}}

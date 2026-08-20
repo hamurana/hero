@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-03-09
 description: "Fundamental, technical and macro analysis aren't three competing answers to one question. They're answers to three different questions — what is this worth, where is the price going, and what is the whole economy doing — and most arguments about which is \"right\" are people answering different questions at each other."
 tags:
-  - Data Snooping
-  - Holding Period Match
-  - Support and Resistance
-  - Confirmation Shopping
+  - Valuation
+  - Cognitive Bias
+  - Investment Risk
 draft: false
 ---
 

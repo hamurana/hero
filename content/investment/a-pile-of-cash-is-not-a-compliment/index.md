@@ -5,6 +5,8 @@ date: 2026-06-01
 description: "Enterprise value below market cap means a company holds more cash than debt. Everyone reads that as strength. Sometimes it is. Sometimes it's a business that has run out of things worth funding, and the balance sheet is telling you so."
 tags:
   - Valuation
+  - Investment Risk
+  - Market Cycles
 draft: false
 ---
 

@@ -4,10 +4,9 @@ topic: Style
 date: 2026-04-06
 description: "You can own eight good pieces and still look unfinished every morning, because a wardrobe isn't a list of garments — it's a set of pairings. Eight combinations you trust will get you dressed faster and better than thirty items you have to solve from scratch each day."
 tags:
-  - Outfit Combinations
-  - Load-Bearing Layer
-  - Denim Company Rule
-  - Decision Elimination
+  - Wardrobe System
+  - Simplicity
+  - Habits & Systems
 draft: false
 ---
 

@@ -4,10 +4,9 @@ topic: Style
 date: 2026-01-06
 description: "There's a good test hiding in a silly question. Would somebody want to steal this hoodie? Warm, solid colour, no giant logo, actually fitted — that hoodie gets borrowed and not returned. The oversized branded one is safe on the shelf forever."
 tags:
-  - Steal Test
-  - Henley Placket
-  - Rehearsal Before Debut
-  - Compliment History
+  - Fit & Tailoring
+  - Colour & Fabric
+  - Wardrobe System
 draft: false
 ---
 

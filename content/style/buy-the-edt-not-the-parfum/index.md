@@ -4,10 +4,9 @@ topic: Style
 date: 2026-02-12
 description: "Fragrance houses train you to read up the range. Eau de toilette, then eau de parfum, then parfum, then something exclusive at the top. More money, more concentration. Except the cheapest version is frequently the one you want."
 tags:
-  - Concentration Ladder
-  - Blue Fragrance Family
-  - Popularity vs Recall
-  - Signature Scent Scarcity
+  - Grooming
+  - Spending
+  - Status Signalling
 draft: false
 ---
 

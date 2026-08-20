@@ -4,10 +4,9 @@ topic: Style
 date: 2026-02-09
 description: "Most men own one pair of shorts and have never thought about the inseam. It's the number that decides whether they read as tailored or as gym kit, and there's a clear sweet spot. Seven inches. Modern, flattering, and still smart enough for dinner outside."
 tags:
-  - Inseam Length
-  - Relaxed Cut Airflow
-  - Trousers in Heat
-  - Shoe-to-Mood Matching
+  - Fit & Tailoring
+  - Dress Codes
+  - Wardrobe System
 draft: false
 ---
 

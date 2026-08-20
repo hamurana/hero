@@ -4,9 +4,9 @@ topic: Health
 date: 2026-03-04
 description: "Two large randomised trials found standard-dose fish oil didn't prevent heart attacks or strokes in healthy people. That's the strongest argument against the capsule — and the popular follow-up claim, that it also causes atrial fibrillation, turns out to apply mainly to doses far above what's in the bottle."
 tags:
-  - REDUCE-IT vs STRENGTH
-  - Dose-Dependent AF Risk
-  - Food Displacement Effect
+  - Nutrition
+  - Cardiovascular Health
+  - Cognitive Bias
 draft: false
 ---
 

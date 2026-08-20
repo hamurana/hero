@@ -4,11 +4,9 @@ topic: Investment
 date: 2026-03-25
 description: "A 22-year-old creator earning $120,000 a year lost the account producing $3–4K a month to a platform ban. He rebuilt to 10,000 followers on a fresh account in 39 days, and it now earns more than the original. The balance was never the thing he owned."
 tags:
-  - Skill as Hedge
-  - Coast FIRE
-  - Volatility Decay
-  - Recurring vs Viral Income
-  - Endowment Effect
+  - Income & Career
+  - Investment Risk
+  - Retirement
 draft: false
 ---
 

@@ -4,9 +4,9 @@ topic: Health
 date: 2026-01-01
 description: "Across 22 randomised trials in older adults, creatine plus resistance training added about **1.37 kg of lean tissue** over training alone. That's a real effect and a small one — and it's zero if you aren't lifting anything."
 tags:
-  - Creatine Kidney Test Artifact
-  - Training-Dependent Effect
-  - Short-Term Memory Not Dementia
+  - Strength Training
+  - Nutrition
+  - Biomarkers
 draft: false
 ---
 

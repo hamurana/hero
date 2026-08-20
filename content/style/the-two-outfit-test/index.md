@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-25
 description: "One filter sorts everything you carry: does it work with jeans and a t-shirt, and does it also work with a suit? Anything that only passes one of those is a specialist item you'll end up swapping in and out, which means eventually you won't."
 tags:
-  - Dual-Context Filter
-  - Pocket Atomiser
-  - Risk-Tiered Rotation
-  - Single-Context Exceptions
+  - Wardrobe System
+  - Simplicity
+  - Grooming
 draft: false
 ---
 

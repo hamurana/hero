@@ -6,6 +6,7 @@ description: "Roughly three in ten adults worldwide have fat in their liver. Mos
 tags:
   - Metabolic Health
   - Biomarkers
+  - Nutrition
 draft: false
 ---
 

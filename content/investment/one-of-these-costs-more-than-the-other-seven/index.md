@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-02-10
 description: "Lists of things to stop buying treat every item as equally guilty. They aren't. One purchase on the standard list costs more than all the others combined, and it's the one people defend hardest."
 tags:
-  - Monthly Payment Anchoring
-  - Loan Term Extension
-  - Depreciation Load
-  - Frugality Ceiling
+  - Spending
+  - Debt
+  - Cognitive Bias
 draft: false
 ---
 

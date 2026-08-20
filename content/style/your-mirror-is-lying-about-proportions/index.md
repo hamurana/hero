@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-29
 description: "A mirror shows you details. A photograph shows you proportions. That's why a shirt can pass inspection every morning for years and then turn up in a family photo looking like it's swallowing you — and why the fastest audit is to stand back and take a picture."
 tags:
-  - Photograph vs Mirror
-  - Dropped Shoulder Seam
-  - Fabric Sheen
-  - Judge the Garment
+  - Fit & Tailoring
+  - Wardrobe System
+  - Colour & Fabric
 draft: false
 ---
 

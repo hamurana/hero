@@ -4,10 +4,9 @@ topic: Style
 date: 2026-04-07
 description: "A signet ring used to be a literal signature — pressed into hot wax to seal a letter or authorise a deal. What makes one worth wearing now isn't the lineage. It's the several hours of thinking the design forces on you."
 tags:
-  - Design Process as Product
-  - Intaglio Engraving
-  - Granted Arms
-  - Invented Tradition
+  - Watches & Accessories
+  - Status Signalling
+  - Simplicity
 draft: false
 ---
 

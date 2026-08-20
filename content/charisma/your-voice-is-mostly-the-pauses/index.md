@@ -5,10 +5,9 @@ date: 2026-05-03
 draft: false
 description: "People work out how much weight to give you in about a sentence. Not from what you said — from how you left it. And the most reliable sign of someone worth listening to isn't a good voice. It's a willingness to stop talking."
 tags:
-  - Uptalk
-  - PAT Framework
-  - Message Density
-  - Triangle Technique
+  - Conversation
+  - Presence
+  - Confidence & Self-Concept
 ---
 
 {{< lead >}}

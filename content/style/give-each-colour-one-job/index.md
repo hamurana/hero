@@ -4,10 +4,9 @@ topic: Style
 date: 2026-04-22
 description: "Before anyone registers your fit, your fabric, or what you paid, they've already read the outfit as a block of colour. That takes about three seconds. Too many colours competing and it reads as busy — even when every single piece was a good choice on its own."
 tags:
-  - Sixty Thirty Ten
-  - Navy Over Black
-  - Ivory Over White
-  - Thumbnail Test
+  - Colour & Fabric
+  - Wardrobe System
+  - Simplicity
 draft: false
 ---
 

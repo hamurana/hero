@@ -4,10 +4,9 @@ topic: Style
 date: 2026-01-01
 description: "Most men past sixty aren't underdressed. They're wearing the wrong version of right. Chinos sit in the middle of every casual outfit, joining the shirt to the shoes, and when they're slightly loose or slightly tired the whole thing quietly comes apart."
 tags:
-  - Middle-of-Outfit Failure
-  - Fit Over Price
-  - Technical Travel Fabric
-  - Three-Pair Rotation
+  - Wardrobe System
+  - Fit & Tailoring
+  - Colour & Fabric
 draft: false
 ---
 

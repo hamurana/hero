@@ -4,10 +4,9 @@ topic: Style
 date: 2026-04-15
 description: "Polo advice covers the collar. It covers the fit. The sleeve gets skipped almost every time, and it's quietly doing more than either. Too wide or too long and your arms look thinner and your shoulders narrower — whatever the shirt cost."
 tags:
-  - Sleeve Terminus
-  - Inspection Order
-  - Daylight Fabric Test
-  - Intention Over Age
+  - Fit & Tailoring
+  - Colour & Fabric
+  - Wardrobe System
 draft: false
 ---
 

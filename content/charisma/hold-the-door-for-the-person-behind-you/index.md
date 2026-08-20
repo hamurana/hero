@@ -5,10 +5,9 @@ date: 2026-02-10
 draft: false
 description: "Hold a door for your date and let it swing shut on whoever's behind her, and you've just told her everything. Not that you have bad manners — that your manners are aimed at her. There's one test underneath every etiquette slip worth worrying about: would you still be doing this if nobody who mattered was watching?"
 tags:
-  - Selective Courtesy
-  - Service Staff Test
-  - Interview-Mode Dating
-  - Reciprocal Disclosure
+  - Etiquette
+  - Relationships
+  - Status Signalling
 ---
 
 {{< lead >}}

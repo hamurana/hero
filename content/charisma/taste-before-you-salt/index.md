@@ -5,10 +5,9 @@ date: 2026-02-23
 draft: false
 description: "Salting your food before tasting it is a tiny thing that gets read as a large one: you decide before you have the information. Some interviewers watch for it on purpose. It's also, quietly, the cheapest table habit anyone can fix."
 tags:
-  - Pre-Salting Tell
-  - Silverware Code
-  - Cultural Bread Etiquette
-  - Friction Reduction
+  - Etiquette
+  - Status Signalling
+  - Presence
 ---
 
 {{< lead >}}

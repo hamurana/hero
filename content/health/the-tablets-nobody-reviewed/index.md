@@ -4,10 +4,9 @@ topic: Health
 date: 2026-03-24
 description: "Taking diphenhydramine daily for three years is associated with a **54% higher risk of dementia** than taking the same dose for three months or less. It's sold over the counter as a sleep aid. Nobody reviews it, because nobody prescribed it."
 tags:
-  - Beers Criteria
-  - Anticholinergic Dementia Risk
-  - Deprescribing
-  - PPI Rebound Acid
+  - Longevity
+  - Biomarkers
+  - Cognitive Bias
 draft: false
 ---
 

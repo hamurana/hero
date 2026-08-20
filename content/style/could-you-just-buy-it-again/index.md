@@ -4,10 +4,9 @@ topic: Style
 date: 2026-01-20
 description: "A thousand bottles, cut down to about ten. The thing that decided it wasn't which ones smelled best. It was a much plainer question: could you walk into a shop tomorrow and buy this again? If yes, it goes. That filter is harsher and more useful than any review."
 tags:
-  - Replaceability Filter
-  - Memory Anchoring
-  - Collection as Inventory
-  - Counterfeit Resale
+  - Grooming
+  - Simplicity
+  - Spending
 draft: false
 ---
 

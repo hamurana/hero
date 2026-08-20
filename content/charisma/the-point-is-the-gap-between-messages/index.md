@@ -5,10 +5,9 @@ date: 2026-01-14
 draft: false
 description: "A text isn't the thing. What she thinks about in the hours after reading it is the thing. Once you see it that way, the goal stops being clever messages and becomes something simpler: does she arrive already looking forward to seeing you?"
 tags:
-  - Anticipation Building
-  - Borrowed Scripts
-  - Shared Memory Prompts
-  - Emoji Correlation Caveat
+  - Relationships
+  - Conversation
+  - Attention
 ---
 
 {{< lead >}}

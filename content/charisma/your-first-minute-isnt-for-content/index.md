@@ -5,11 +5,9 @@ date: 2026-04-11
 draft: false
 description: "You have about ten seconds before a room decides whether to listen. Spending them on \"today I'm going to talk about\" is how most talks lose people before the first slide. The whole opening minute is for winning attention, and none of it is for information."
 tags:
-  - Prop Opening
-  - First-Minute Engagement
-  - Individual Over Statistic
-  - Persuasion Ethics
-  - Forced Callback
+  - Conversation
+  - Attention
+  - Presence
 ---
 
 {{< lead >}}

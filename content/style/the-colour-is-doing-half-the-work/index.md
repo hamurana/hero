@@ -4,10 +4,9 @@ topic: Style
 date: 2026-02-21
 description: "Polo advice nearly always stops at fit. But two polos can fit identically and land completely differently, and the thing separating them is colour. Faded warm tones drain your face. Deep saturated ones do the opposite, and they're slimming besides."
 tags:
-  - Colour Saturation
-  - Contrast Loss With Age
-  - Piqué Cotton
-  - Collar Spring-Back Test
+  - Colour & Fabric
+  - Fit & Tailoring
+  - Grooming
 draft: false
 ---
 

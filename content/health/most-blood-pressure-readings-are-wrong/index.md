@@ -6,6 +6,7 @@ description: "A cuff two sizes too small adds nearly 20 mmHg. An unsupported arm
 tags:
   - Cardiovascular Health
   - Biomarkers
+  - Cognitive Bias
 draft: false
 ---
 

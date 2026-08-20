@@ -4,11 +4,9 @@ topic: Investment
 date: 2026-04-06
 description: "The biggest driver of whether someone retires comfortably isn't their salary, their fund picks, or their willpower. It's whether a form was ticked for them on their first day. Automatic enrolment does more work than every piece of financial advice combined."
 tags:
-  - Automatic Enrollment
-  - Default Effect
-  - Median vs Average
-  - Cash-Out Leakage
-  - Roth Catch-Up Rule
+  - Retirement
+  - Habits & Systems
+  - Cognitive Bias
 draft: false
 ---
 

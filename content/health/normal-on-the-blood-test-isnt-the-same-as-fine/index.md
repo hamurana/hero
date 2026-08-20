@@ -4,10 +4,9 @@ topic: Health
 date: 2026-02-13
 description: "Standard blood panels are built to catch late-stage disease, not early depletion. Which is why people spend years being told everything looks normal while feeling steadily worse — and why the correct instruction for most of what follows is *test, don't guess*."
 tags:
-  - Ferritin vs Haemoglobin
-  - PPI Nutrient Depletion
-  - Folate Masking B12 Deficiency
-  - Osmotic Demyelination Risk
+  - Biomarkers
+  - Nutrition
+  - Longevity
 draft: false
 ---
 

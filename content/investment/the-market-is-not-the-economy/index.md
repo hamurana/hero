@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-04-14
 description: "In February 2020 the market was at record highs. A month later it had fallen 34% in weeks, the fastest crash in history. Twenty-two million Americans lost their jobs in a fortnight — and the market then rose 30% in two months. Nothing was broken. The two things were never measuring the same thing."
 tags:
-  - Forward Discounting
-  - Fed Put
-  - Uncertainty vs Bad News
-  - Foreign Revenue Share
+  - Market Cycles
+  - Valuation
+  - Cognitive Bias
 draft: false
 ---
 

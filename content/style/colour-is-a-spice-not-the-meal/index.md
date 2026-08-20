@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-23
 description: "Colour does the same jobs in a wardrobe that it does in nature: hide, attract, or warn. An office dress code is camouflage. A red tie is a warning light. Most people never choose which one they're doing, and then wonder why a room reads them a particular way."
 tags:
-  - Hue Shade Tint Tone
-  - Camouflage vs Signal
-  - Skin Tone Matching
-  - Tyrian Purple
+  - Colour & Fabric
+  - Status Signalling
+  - Dress Codes
 draft: false
 ---
 

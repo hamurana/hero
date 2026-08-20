@@ -6,6 +6,7 @@ description: "Every ETF fact sheet buries one number that predicts your outcome 
 tags:
   - Investment Risk
   - ETFs & Funds
+  - Emotional Regulation
 draft: false
 ---
 

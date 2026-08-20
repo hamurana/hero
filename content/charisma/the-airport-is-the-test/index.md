@@ -5,10 +5,9 @@ date: 2026-04-14
 draft: false
 description: "Almost nobody sees what you earn or what you drive. Everybody sees how fast you're moving. Speed is the most visible thing about a person, and hurrying reads as *behind*, which is why the airport is the honest test of everything else."
 tags:
-  - Unhurried Pace
-  - Non-Reactivity
-  - Specific Compliments
-  - Manufactured Unpredictability
+  - Presence
+  - Emotional Regulation
+  - Status Signalling
 ---
 
 {{< lead >}}

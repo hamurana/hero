@@ -4,10 +4,9 @@ topic: Style
 date: 2026-03-17
 description: "Razor adverts sell handles, pivoting heads, lubrication strips, and blade counts. Read a few and notice what's never mentioned: how sharp the blade is. That's the one thing determining whether a shave is good, and nobody claims it."
 tags:
-  - Blade Sharpness
-  - Cost Per Decade
-  - Fat Content Lubrication
-  - Grain Mapping
+  - Grooming
+  - Spending
+  - Durability & Maintenance
 draft: false
 ---
 

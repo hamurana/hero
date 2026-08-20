@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-21
 description: "White linen trousers get written off as too white, too impractical, too wrinkly, too hard to match. Keep them constant, change only the shirt, and you get well over a dozen outfits from the thing you thought you couldn't wear. The difficulty was never the trousers."
 tags:
-  - Constant Base Rotation
-  - Medium Contrast
-  - Side Tabs
-  - Copy Proven Looks
+  - Wardrobe System
+  - Colour & Fabric
+  - Fit & Tailoring
 draft: false
 ---
 

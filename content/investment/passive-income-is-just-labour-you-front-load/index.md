@@ -6,6 +6,7 @@ description: "Nothing on any passive income list is passive on day one. You're b
 tags:
   - Income & Career
   - Compounding
+  - Cognitive Bias
 draft: false
 ---
 

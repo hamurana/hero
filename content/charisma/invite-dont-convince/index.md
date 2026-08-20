@@ -5,11 +5,9 @@ date: 2026-01-19
 draft: false
 description: "Trying to convince someone is a way of telling them you need something from them. That's the part that pushes people away — not the argument. Say where you're going and let people decide. You end up with fewer debates and better company."
 tags:
-  - Filtering Over Convincing
-  - Integrity Erosion
-  - Going First
-  - Vulnerability Sequencing
-  - Small Talk as Screening
+  - Conversation
+  - Relationships
+  - Confidence & Self-Concept
 ---
 
 {{< lead >}}

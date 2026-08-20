@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-14
 description: "Five dress shoes will cover almost everything, but only if you buy them in a particular order and — this is the part people miss — in deliberately different browns. Two pairs in near-identical shades is one wasted pair."
 tags:
-  - Shade Spacing
-  - Wholecut Oxford
-  - Open vs Closed Lacing
-  - Combination Maximising
+  - Footwear
+  - Colour & Fabric
+  - Wardrobe System
 draft: false
 ---
 

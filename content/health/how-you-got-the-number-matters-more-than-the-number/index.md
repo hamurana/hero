@@ -4,9 +4,9 @@ topic: Health
 date: 2026-03-10
 description: "A trial of over 10,000 people with type 2 diabetes was **stopped early because the group pushed to a near-normal HbA1c was dying at a 22% higher rate**. The same number reached through food and movement is protective. Reached with aggressive medication, it can kill you."
 tags:
-  - ACCORD Trial
-  - Hypoglycaemia Mortality Paradox
-  - Glucose-Dementia Continuum
+  - Metabolic Health
+  - Biomarkers
+  - Longevity
 draft: false
 ---
 

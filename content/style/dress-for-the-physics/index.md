@@ -4,10 +4,9 @@ topic: Style
 date: 2026-01-19
 description: "Summer dressing is usually argued as taste. Most of it is physics, and the numbers are less subtle than you'd expect. A black cotton tee absorbs around ten times the heat a white one does. That isn't a preference. That's a measurement."
 tags:
-  - Visible Reflectance
-  - Chimney Effect
-  - Open Weave
-  - TRPM8 Cooling
+  - Colour & Fabric
+  - Dress Codes
+  - Wardrobe System
 draft: false
 ---
 

@@ -4,10 +4,9 @@ topic: Style
 date: 2026-04-27
 description: "Almost nothing that makes daily life feel richer requires more money. It requires the same money pointed somewhere else. Four takeaways becomes good olive oil and bread from a real bakery. A season of cheap tops becomes one wool blazer. The budget doesn't move."
 tags:
-  - Spending Redirection
-  - Secondhand Patina
-  - Ritual Over Object
-  - Mid-Price Optimum
+  - Spending
+  - Habits & Systems
+  - Simplicity
 draft: false
 ---
 

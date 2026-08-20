@@ -4,10 +4,9 @@ topic: Style
 date: 2026-04-12
 description: "Men don't look cheap because their clothes were inexpensive. They look cheap because their clothes are trying too hard. Which means the fastest upgrade available is usually to remove the thing you paid extra for — the logo, the buckle, the watch that arrived in its own box."
 tags:
-  - Logo Removal
-  - Two-Belt Rule
-  - Eyewear Datedness
-  - Maintained Not Perfect
+  - Status Signalling
+  - Simplicity
+  - Durability & Maintenance
 draft: false
 ---
 

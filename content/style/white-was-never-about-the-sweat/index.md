@@ -4,10 +4,9 @@ topic: Style
 date: 2026-02-04
 description: "Tennis whites are usually explained as practical — white hides sweat, white reflects heat. Neither is really why. Before washing machines, keeping white clothes white took either a full day of labour or the money to pay someone. That was the message."
 tags:
-  - Class Signalling
-  - Weave Texture
-  - Debunked Folklore
-  - Costume vs Kit
+  - Status Signalling
+  - Dress Codes
+  - Colour & Fabric
 draft: false
 ---
 

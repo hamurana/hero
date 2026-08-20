@@ -4,10 +4,9 @@ topic: Health
 date: 2026-02-25
 description: "Most people who lose significant weight regain it. That isn't a failure of discipline — it's that losing weight and keeping it off are two different skills, and an entire industry only teaches the first."
 tags:
-  - Post-Weight-Loss Hormonal Adaptation
-  - NEAT Decline
-  - Weight Loss in Waves
-  - Identity-Based Maintenance
+  - Metabolic Health
+  - Habits & Systems
+  - Confidence & Self-Concept
 draft: false
 ---
 

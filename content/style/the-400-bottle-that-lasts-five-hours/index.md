@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-08
 description: "Creed Aventus costs over $400, lasts about five hours, and projects a foot. It comes in a cardboard box with a plastic lid. It is also genuinely beautiful. All true at once, and only one of those is on the price tag."
 tags:
-  - Longevity vs Price
-  - Projection Radius
-  - Clone Economics
-  - Cost of Versatility
+  - Grooming
+  - Spending
+  - Status Signalling
 draft: false
 ---
 

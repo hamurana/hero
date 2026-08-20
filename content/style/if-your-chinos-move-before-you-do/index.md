@@ -4,10 +4,9 @@ topic: Style
 date: 2026-03-30
 description: "There's a quick test for whether your trousers are too big. Take a step and watch. If the fabric moves before your leg does, there's more of it than there needs to be — and that surplus is what's making you look shorter and heavier than you are."
 tags:
-  - Fabric Lag Test
-  - Slim-Straight Cut
-  - Hem Over Replace
-  - Rise and Shirt Length
+  - Fit & Tailoring
+  - Colour & Fabric
+  - Durability & Maintenance
 draft: false
 ---
 

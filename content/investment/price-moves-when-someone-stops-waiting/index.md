@@ -4,11 +4,9 @@ topic: Investment
 date: 2026-01-08
 description: "Price doesn't move because of news. It moves because somebody decided they'd waited long enough and accepted a worse deal. Every chart you've ever looked at is a record of who ran out of patience first."
 tags:
-  - Order Book Depth
-  - Slippage
-  - Liquidity Provision
-  - Stop-Loss Cascade
-  - Gap Risk
+  - Market Cycles
+  - Investment Risk
+  - Valuation
 draft: false
 ---
 

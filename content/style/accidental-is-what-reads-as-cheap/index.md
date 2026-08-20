@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-15
 description: "Expensive clothes can still look cheap, and there's one thing behind it every time: something in the picture looks accidental rather than chosen. Almost none of the fixes involve buying anything. Most of them are half an hour and a brush."
 tags:
-  - Accidental vs Chosen
-  - Outfit Anchor
-  - Fabric Fatigue
-  - Fidget Tell
+  - Durability & Maintenance
+  - Status Signalling
+  - Wardrobe System
 draft: false
 ---
 

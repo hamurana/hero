@@ -5,10 +5,9 @@ date: 2026-03-24
 draft: false
 description: "There's one test underneath every bit of old-fashioned good manners toward a date or partner: are you giving up a small amount of your own comfort so she has more of hers? If yes, it counts. If it costs you nothing, it's probably just choreography."
 tags:
-  - Comfort Trade Test
-  - Traffic-Side Walking
-  - Chivalry as Judgment
-  - Degendered Courtesy
+  - Etiquette
+  - Relationships
+  - Presence
 ---
 
 {{< lead >}}

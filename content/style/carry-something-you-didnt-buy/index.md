@@ -4,10 +4,9 @@ topic: Style
 date: 2026-03-31
 description: "Everyday carry has drifted into gear collecting — tactical this, titanium that, six things doing the job of two. The best item in most men's pockets isn't any of it. It's the pocket knife that belonged to a grandfather, and it's better than anything you could order."
 tags:
-  - Inherited Objects
-  - Six-Item Framework
-  - One-Week Trial
-  - Curation as Display
+  - Watches & Accessories
+  - Simplicity
+  - Relationships
 draft: false
 ---
 

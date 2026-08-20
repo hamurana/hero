@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-02-12
 description: "Imagine someone gives you a Lamborghini. Free. You now owe five times the insurance, premium fuel, tyres priced like a holiday, servicing at $1,500–2,000 a year, and months of waiting whenever a part fails. The purchase price was the cheap part, and it was zero."
 tags:
-  - Diderot Effect
-  - Recurring Cost Tail
-  - Hedonic Adaptation
-  - Optionality Cost
+  - Spending
+  - Cognitive Bias
+  - Durability & Maintenance
 draft: false
 ---
 

@@ -4,10 +4,9 @@ topic: Health
 date: 2026-02-03
 description: "Nothing you eat clears an artery the way a plumber clears a drain. But three categories of vegetable, eaten consistently for years, measurably slow arterial ageing, keep existing plaque more stable, and lower blood pressure in controlled trials. That's a smaller claim and a far better supported one."
 tags:
-  - Matrix Gla Protein
-  - Bile Acid Binding
-  - Dietary Nitrate to Nitric Oxide
-  - Warfarin Vitamin K Interaction
+  - Nutrition
+  - Cardiovascular Health
+  - Cognitive Bias
 draft: false
 ---
 

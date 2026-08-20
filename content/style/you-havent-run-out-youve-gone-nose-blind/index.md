@@ -4,10 +4,9 @@ topic: Style
 date: 2026-04-20
 description: "Two hours in, you can't smell your fragrance any more, so you top it up. Everyone around you can still smell it perfectly well. You haven't run out — your nose has switched off, which it does on purpose, and the reapplication is the mistake."
 tags:
-  - Olfactory Fatigue
-  - Supraclavicular Application
-  - Scent Bubble
-  - Social Dose Ceiling
+  - Grooming
+  - Etiquette
+  - Presence
 draft: false
 ---
 

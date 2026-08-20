@@ -4,10 +4,9 @@ topic: Health
 date: 2026-01-10
 description: "In a randomised crossover trial, 40 g a day of resistant starch for eight weeks produced a mean weight loss of **2.8 kg** — with no calorie restriction, against an energy-matched control starch. The mechanism wasn't willpower. It was a change in which bacteria were living in the participants' colons."
 tags:
-  - Resistant Starch Retrogradation
-  - Bifidobacterium adolescentis
-  - GLP-1 vs Semaglutide Magnitude
-  - Gut-Liver Axis
+  - Gut Health
+  - Nutrition
+  - Metabolic Health
 draft: false
 ---
 

@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-19
 description: "Navy, grey, beige, white, brown — the safe choices, and the least forgiving ones. Neutrals aren't boring. They're revealing. With nothing bright to look at, all that's left is whether you made any decisions, and everyone can see the answer."
 tags:
-  - Three-Level Depth
-  - Face-Framing Rule
-  - Texture Vocabulary
-  - Single Interruption
+  - Colour & Fabric
+  - Wardrobe System
+  - Simplicity
 draft: false
 ---
 

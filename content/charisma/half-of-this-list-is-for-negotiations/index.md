@@ -5,11 +5,9 @@ date: 2026-01-12
 draft: false
 description: "A neutral face, answering questions with questions, holding eye contact while someone talks — these get sold together as habits of an impressive man. Some of them are. Some are negotiating tools, and running a negotiating tool on people who like you is how you end up with fewer of them."
 tags:
-  - Poker Face
-  - Epoxy Eyes
-  - Question-for-a-Question
-  - Negotiation Tools Misapplied
-  - Fragrance Rotation
+  - Conversation
+  - Presence
+  - Relationships
 ---
 
 {{< lead >}}

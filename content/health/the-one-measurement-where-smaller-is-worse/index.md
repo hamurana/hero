@@ -4,9 +4,9 @@ topic: Health
 date: 2026-05-04
 description: "Nearly every body measurement in health is a warning when it goes up. Thigh circumference runs the other way — below roughly **60 cm**, cardiovascular disease and premature death risk climb steeply. And above it, a bigger thigh buys you nothing at all."
 tags:
-  - Thigh Circumference Threshold
-  - Myokine Signalling
-  - Subcutaneous vs Visceral Fat
+  - Biomarkers
+  - Strength Training
+  - Cardiovascular Health
 draft: false
 ---
 

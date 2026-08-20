@@ -4,10 +4,9 @@ topic: Style
 date: 2026-01-31
 description: "A deluxe Disney resort room runs around $700 a night. The room is not worth $700. What you're buying is the short walk to the park gate and a set of perks nobody else is allowed to sell you. That's a real product. It just isn't luxury."
 tags:
-  - Artificial Opulence
-  - Proximity Premium
-  - Timeshare Flywheel
-  - Access vs Luxury
+  - Spending
+  - Status Signalling
+  - Cognitive Bias
 draft: false
 ---
 

@@ -6,6 +6,7 @@ description: "Fund types used to be sorted by who could afford the door. Hedge f
 tags:
   - ETFs & Funds
   - Index Investing
+  - Fees & Costs
 draft: false
 ---
 

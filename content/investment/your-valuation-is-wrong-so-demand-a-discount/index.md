@@ -4,10 +4,9 @@ topic: Investment
 date: 2026-03-06
 description: "Every intrinsic value calculation you will ever do is wrong. That's not a criticism of the method — it's the reason the method includes a margin of safety. The discount isn't caution. It's an admission built into the arithmetic."
 tags:
-  - Margin of Safety
-  - Owner Earnings
-  - Terminal Value Sensitivity
-  - Circle of Competence
+  - Valuation
+  - Investment Risk
+  - Cognitive Bias
 draft: false
 ---
 

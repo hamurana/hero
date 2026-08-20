@@ -4,9 +4,9 @@ topic: Health
 date: 2026-02-09
 description: "Across nearly 27,000 people in 32 countries, ten modifiable risk factors accounted for about **90% of strokes**. One of them — high blood pressure — accounted for nearly **half on its own**. It produces no symptoms until it produces a catastrophe."
 tags:
-  - INTERSTROKE Population-Attributable Risk
-  - TIA 48-Hour Window
-  - Home Blood Pressure Monitoring
+  - Cardiovascular Health
+  - Biomarkers
+  - Longevity
 draft: false
 ---
 

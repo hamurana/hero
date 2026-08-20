@@ -4,10 +4,9 @@ topic: Style
 date: 2026-05-22
 description: "The usual objection to a safety razor is time. Three passes, a brush, a lather, cleaning up afterwards — fine on a Sunday, impossible on a Tuesday. There's a hybrid that gets the same day-long smoothness in five or six minutes."
 tags:
-  - Hybrid Shave
-  - Blade Angle
-  - Skin Tension
-  - Multi-Pass Sequence
+  - Grooming
+  - Habits & Systems
+  - Simplicity
 draft: false
 ---
 
